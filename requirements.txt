@@ -1,0 +1,28 @@
+# Bengaluru Festival Demand — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# HTTP / API
+requests>=2.31.0
+
+# Database
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Retry logic
+tenacity>=8.2.0
+
+# Timezone handling
+pytz>=2023.3
+
+# Note: pathlib is part of the Python standard library (>=3.4) and
+# does not need to be installed separately.

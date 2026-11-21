@@ -1,0 +1,146 @@
+{
+  "bengaluru_diwali_shopping": {
+    "query": "Bengaluru Diwali shopping",
+    "slug": "bengaluru_diwali_shopping",
+    "timestamp": "2026-11-21T05:45:58.199736+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 35,
+    "error": null,
+    "cached": false
+  },
+  "bangalore_diwali_traffic": {
+    "query": "Bangalore Diwali traffic",
+    "slug": "bangalore_diwali_traffic",
+    "timestamp": "2026-11-21T05:46:16.464210+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 35,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_ganesh_chaturthi": {
+    "query": "Bengaluru Ganesh Chaturthi",
+    "slug": "bengaluru_ganesh_chaturthi",
+    "timestamp": "2026-11-21T05:46:31.813221+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 56,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_durga_puja": {
+    "query": "Bengaluru Durga Puja",
+    "slug": "bengaluru_durga_puja",
+    "timestamp": "2026-11-21T05:46:46.989690+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 59,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_dasara": {
+    "query": "Bengaluru Dasara",
+    "slug": "bengaluru_dasara",
+    "timestamp": "2026-11-21T05:46:53.274401+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 51,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_festival_travel": {
+    "query": "Bengaluru festival travel",
+    "slug": "bengaluru_festival_travel",
+    "timestamp": "2026-11-21T05:46:56.372412+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 75,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_holiday_travel": {
+    "query": "Bengaluru holiday travel",
+    "slug": "bengaluru_holiday_travel",
+    "timestamp": "2026-11-21T05:46:59.490643+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 34,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_long_weekend": {
+    "query": "Bengaluru long weekend",
+    "slug": "bengaluru_long_weekend",
+    "timestamp": "2026-11-21T05:47:02.947101+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 59,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_market_festival": {
+    "query": "Bengaluru market festival",
+    "slug": "bengaluru_market_festival",
+    "timestamp": "2026-11-21T05:47:09.261993+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 32,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_traffic_festival": {
+    "query": "Bengaluru traffic festival",
+    "slug": "bengaluru_traffic_festival",
+    "timestamp": "2026-11-21T05:47:12.261908+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 35,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_restaurant_festival": {
+    "query": "Bengaluru restaurant festival",
+    "slug": "bengaluru_restaurant_festival",
+    "timestamp": "2026-11-21T05:47:15.405893+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 49,
+    "error": null,
+    "cached": false
+  },
+  "bangalore_traffic": {
+    "query": "Bangalore traffic",
+    "slug": "bangalore_traffic",
+    "timestamp": "2026-11-21T05:47:18.531419+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 76,
+    "error": null,
+    "cached": false
+  },
+  "karnataka_festival_travel": {
+    "query": "Karnataka festival travel",
+    "slug": "karnataka_festival_travel",
+    "timestamp": "2026-11-21T05:47:25.075892+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 76,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_ugadi": {
+    "query": "Bengaluru Ugadi",
+    "slug": "bengaluru_ugadi",
+    "timestamp": "2026-11-21T05:47:28.680390+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 54,
+    "error": null,
+    "cached": false
+  },
+  "bengaluru_sankranti": {
+    "query": "Bengaluru Sankranti",
+    "slug": "bengaluru_sankranti",
+    "timestamp": "2026-11-21T05:47:32.159986+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 54,
+    "error": null,
+    "cached": false
+  },
+  "bangalore_diwali": {
+    "query": "Bangalore Diwali",
+    "slug": "bangalore_diwali",
+    "timestamp": "2026-11-21T05:47:35.231810+00:00",
+    "source": "GOOGLE_NEWS_RSS",
+    "articles_raw": 50,
+    "error": null,
+    "cached": false
+  }
+}

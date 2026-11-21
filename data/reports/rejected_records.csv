@@ -1,0 +1,1 @@
+location_id,year,latitude,longitude,elevation_m,timestamp_raw,temperature_2m,relative_humidity_2m,precipitation,rain,wind_speed_10m,weather_code,timestamp_ist,data_quality_flag,source_table,rejection_reason,article_id,title,url,domain,published_at,observed_at,query_keyword,festival_name,topic,language,collected_at,source,relevance_flag,missing_title_flag,missing_url_flag

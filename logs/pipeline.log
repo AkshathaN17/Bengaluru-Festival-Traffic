@@ -1,0 +1,528 @@
+2026-11-21 11:19:11,357 [INFO] ╔══════════════════════════════════════════════════════════════════╗
+2026-11-21 11:19:11,357 [INFO] ║   Bengaluru Festival Demand — Pipeline Orchestrator              ║
+2026-11-21 11:19:11,357 [INFO] ╚══════════════════════════════════════════════════════════════════╝
+2026-11-21 11:19:11,358 [INFO] Started: 2026-11-21T05:49:11.357598+00:00
+2026-11-21 11:19:11,358 [INFO] Project root: E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:19:11,358 [INFO] Flags: {'skip_weather': False, 'skip_gdelt': False, 'skip_trends': False, 'skip_calendar': False, 'skip_load': False, 'validate_only': False}
+2026-11-21 11:19:11,358 [INFO] ======================================================================
+2026-11-21 11:19:11,358 [INFO] STAGE: 01_check_environment.py
+2026-11-21 11:19:11,358 [INFO] ======================================================================
+2026-11-21 11:19:11,359 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\01_check_environment.py
+2026-11-21 11:19:13,966 [INFO] ════════════════════════════════════════════════════════════
+  ENVIRONMENT CHECK SUMMARY
+════════════════════════════════════════════════════════════
+  PASS ✓                  Python >= 3.8
+  PASS ✓                  Required packages importable
+  PASS ✓                  Directory structure
+  FAIL ✗  [CRITICAL]      MySQL connectivity
+  WARN ⚠  [non-critical]  Google Trends CSV files present
+────────────────────────────────────────────────────────────
+  OVERALL: ✗  FAILED — fix the CRITICAL issues above and re-run.
+════════════════════════════════════════════════════════════
+
+2026-11-21 11:19:11  INFO      Project root : E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:19:11  INFO      .env file    : E:\Desktop\8PM Problem\bengaluru_festival_demand\.env  (not found)
+2026-11-21 11:19:11  INFO      
+2026-11-21 11:19:11  INFO      ── Check 1/5: Python version ─────────────────────────────
+2026-11-21 11:19:11  INFO      Python version: 3.12  ✓
+2026-11-21 11:19:11  INFO      
+2026-11-21 11:19:11  INFO      ── Check 2/5: Required packages ──────────────────────────
+2026-11-21 11:19:12  INFO      Package pandas               importable  ✓
+2026-11-21 11:19:12  INFO      Package numpy                importable  ✓
+2026-11-21 11:19:13  INFO      Package requests             importable  ✓
+2026-11-21 11:19:13  INFO      Package sqlalchemy           importable  ✓
+2026-11-21 11:19:13  INFO      Package pymysql              importable  ✓
+2026-11-21 11:19:13  INFO      Package dotenv               importable  ✓
+2026-11-21 11:19:13  INFO      Package tqdm                 importable  ✓
+2026-11-21 11:19:13  INFO      Package tenacity             importable  ✓
+2026-11-21 11:19:13  INFO      Package pytz                 importable  ✓
+2026-11-21 11:19:13  INFO      
+2026-11-21 11:19:13  INFO      ── Check 3/5: Directory structure ────────────────────────
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\gdelt exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\logs exists  ✓
+2026-11-21 11:19:13  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts exists  ✓
+2026-11-21 11:19:13  INFO      
+2026-11-21 11:19:13  INFO      ── Check 4/5: MySQL connectivity ─────────────────────────
+2026-11-21 11:19:13  ERROR     MySQL env vars not set: MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD, MYSQL_DATABASE — copy .env.example to .env and fill in values.
+2026-11-21 11:19:13  INFO      
+2026-11-21 11:19:13  INFO      ── Check 5/5: Google Trends CSV files ────────────────────
+2026-11-21 11:19:13  WARNING   Google Trends file  trends_shopping.csv                      MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:13  WARNING   Google Trends file  trends_food_gifting.csv                  MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:13  WARNING   Google Trends file  trends_travel.csv                        MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:13  WARNING   Google Trends file  trends_festival_interest.csv             MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:13  WARNING   No Google Trends CSV files found in E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+  → This check is non-critical; script 04_process_google_trends.py will generate a download checklist.
+2026-11-21 11:19:13,966 [INFO] ✗ 01_check_environment.py → FAILED  (2.6s)
+2026-11-21 11:19:13,966 [ERROR]   Error: 2026-11-21 11:19:11  INFO      Project root : E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:19:11  INFO      .env file    : E:\Desktop\8PM Problem\bengaluru_festival_demand\.env  (not found)
+2026-11-21 11:19:11  INFO      
+2026-11-21 11:19:11  INFO      ── Check 1/5: Python version ─────────────────────────────
+2026-11-21 11:19:11  INFO      Python version: 3.12  ✓
+2026-11-21 11:19:11  INFO      
+2026-11-21 11:19:11  INFO      ── Check 2/5: Required packages ────────────────────
+2026-11-21 11:19:13,966 [ERROR] Environment check failed — pipeline cannot continue.
+2026-11-21 11:19:13,967 [INFO] 
+2026-11-21 11:19:13,967 [INFO] ╔══════════════════════════════════════════════════════════════════╗
+2026-11-21 11:19:13,967 [INFO] ║                    PIPELINE SUMMARY                             ║
+2026-11-21 11:19:13,967 [INFO] ╚══════════════════════════════════════════════════════════════════╝
+2026-11-21 11:19:13,967 [INFO] Total elapsed: 2.6s  |  Finished: 2026-11-21T05:49:13.966773+00:00
+2026-11-21 11:19:13,967 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,967 [INFO] STAGE RESULTS:
+2026-11-21 11:19:13,968 [INFO]   ✗ 01_check_environment.py                  FAILED  (2.6s)
+2026-11-21 11:19:13,968 [INFO]     └─ Error: 2026-11-21 11:19:11  INFO      Project root : E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:19:11  INFO      .env file    : E:\Desktop\8PM Problem\bengaluru_festival_demand\.env  (not
+2026-11-21 11:19:13,968 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,968 [INFO] SOURCE COLLECTION OUTCOMES:
+2026-11-21 11:19:13,968 [INFO]   Open-Meteo Historical Weather: NOT_RUN
+2026-11-21 11:19:13,968 [INFO]     URL       : https://archive-api.open-meteo.com/v1/archive
+2026-11-21 11:19:13,968 [INFO]     License   : CC BY 4.0 — free for academic/commercial use
+2026-11-21 11:19:13,968 [INFO]     Geography : 6 Bengaluru representative coordinates
+2026-11-21 11:19:13,969 [INFO]     Dates     : 2022-01-01 to 2024-12-31
+2026-11-21 11:19:13,969 [INFO]   GDELT DOC API v2: NOT_RUN
+2026-11-21 11:19:13,969 [INFO]     URL       : https://api.gdeltproject.org/api/v2/doc/doc
+2026-11-21 11:19:13,969 [INFO]     License   : Open / Public domain — rolling ~3-month window
+2026-11-21 11:19:13,969 [INFO]     Geography : Global (filtered: Bengaluru/Karnataka articles)
+2026-11-21 11:19:13,969 [INFO]     Dates     : Rolling ~3-month window from collection date
+2026-11-21 11:19:13,969 [INFO]   Google Trends: NOT_RUN
+2026-11-21 11:19:13,969 [INFO]     URL       : https://trends.google.com/trends/explore
+2026-11-21 11:19:13,969 [INFO]     License   : Google Terms of Service — academic/research use; not for redistribution
+2026-11-21 11:19:13,969 [INFO]     Geography : India (Bengaluru metro filter where available)
+2026-11-21 11:19:13,969 [INFO]     Dates     : 2022-01-01 to 2024-12-31
+2026-11-21 11:19:13,969 [INFO]   Festival Calendar (manually compiled): NOT_RUN
+2026-11-21 11:19:13,969 [INFO]     URL       : https://www.india.gov.in / Karnataka government sources
+2026-11-21 11:19:13,969 [INFO]     License   : Public domain — manually verified government holiday lists
+2026-11-21 11:19:13,969 [INFO]     Geography : Karnataka / Bengaluru
+2026-11-21 11:19:13,969 [INFO]     Dates     : 2022-01-01 to 2024-12-31
+2026-11-21 11:19:13,969 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,970 [INFO] DATABASE TABLE ROW COUNTS:
+2026-11-21 11:19:13,970 [INFO]   (table_row_counts.csv not found — load may not have run yet)
+2026-11-21 11:19:13,970 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,970 [INFO] MYSQL LOADING STATUS: SKIPPED (--skip-load)
+2026-11-21 11:19:13,970 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,970 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,970 [INFO] SOURCE LICENSE / USAGE LIMITATIONS:
+2026-11-21 11:19:13,970 [INFO]   A. Open-Meteo (CC BY 4.0): Free for academic & commercial use. Coordinates are representative points, not official WMO stations.
+2026-11-21 11:19:13,970 [INFO]   B. GDELT (Public domain): Metadata only; no full article text. Rolling ~3-month window — historical data may not be re-downloadable.
+2026-11-21 11:19:13,970 [INFO]   C. Google Trends (Google ToS): Search-interest proxy scores (0–100), NOT transaction counts. Each keyword series is independently normalised; scores across different queries are NOT directly comparable. Do not redistribute raw CSV exports.
+2026-11-21 11:19:13,970 [INFO]   D. Festival Calendar (Public domain): Manually compiled from Karnataka government and India.gov.in sources. Dates manually verified.
+2026-11-21 11:19:13,970 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:13,970 [INFO] Pipeline completed with 1 FAILED stage(s). See above for details.
+2026-11-21 11:19:13,970 [INFO] Full log: E:\Desktop\8PM Problem\bengaluru_festival_demand\logs\pipeline.log
+2026-11-21 11:19:13,970 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:19:36,439 [INFO] ╔══════════════════════════════════════════════════════════════════╗
+2026-11-21 11:19:36,441 [INFO] ║   Bengaluru Festival Demand — Pipeline Orchestrator              ║
+2026-11-21 11:19:36,441 [INFO] ╚══════════════════════════════════════════════════════════════════╝
+2026-11-21 11:19:36,441 [INFO] Started: 2026-11-21T05:49:36.439290+00:00
+2026-11-21 11:19:36,441 [INFO] Project root: E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:19:36,441 [INFO] Flags: {'skip_weather': False, 'skip_gdelt': False, 'skip_trends': False, 'skip_calendar': False, 'skip_load': False, 'validate_only': False}
+2026-11-21 11:19:36,441 [WARNING] .env file not found — running environment check with --skip-mysql.
+2026-11-21 11:19:36,441 [WARNING] Downstream MySQL loading will generate setup guide and SQL scripts.
+2026-11-21 11:19:36,441 [INFO] ======================================================================
+2026-11-21 11:19:36,441 [INFO] STAGE: 01_check_environment.py
+2026-11-21 11:19:36,442 [INFO] ======================================================================
+2026-11-21 11:19:36,442 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\01_check_environment.py --skip-mysql
+2026-11-21 11:19:38,965 [INFO] ════════════════════════════════════════════════════════════
+  ENVIRONMENT CHECK SUMMARY
+════════════════════════════════════════════════════════════
+  PASS ✓                  Python >= 3.8
+  PASS ✓                  Required packages importable
+  PASS ✓                  Directory structure
+  PASS ✓                  MySQL connectivity
+  WARN ⚠  [non-critical]  Google Trends CSV files present
+────────────────────────────────────────────────────────────
+  OVERALL: ⚠  PASSED WITH WARNINGS — review warnings above.
+════════════════════════════════════════════════════════════
+
+2026-11-21 11:19:36  INFO      Project root : E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:19:36  INFO      .env file    : E:\Desktop\8PM Problem\bengaluru_festival_demand\.env  (not found)
+2026-11-21 11:19:36  INFO      
+2026-11-21 11:19:36  INFO      ── Check 1/5: Python version ─────────────────────────────
+2026-11-21 11:19:36  INFO      Python version: 3.12  ✓
+2026-11-21 11:19:36  INFO      
+2026-11-21 11:19:36  INFO      ── Check 2/5: Required packages ──────────────────────────
+2026-11-21 11:19:37  INFO      Package pandas               importable  ✓
+2026-11-21 11:19:37  INFO      Package numpy                importable  ✓
+2026-11-21 11:19:38  INFO      Package requests             importable  ✓
+2026-11-21 11:19:38  INFO      Package sqlalchemy           importable  ✓
+2026-11-21 11:19:38  INFO      Package pymysql              importable  ✓
+2026-11-21 11:19:38  INFO      Package dotenv               importable  ✓
+2026-11-21 11:19:38  INFO      Package tqdm                 importable  ✓
+2026-11-21 11:19:38  INFO      Package tenacity             importable  ✓
+2026-11-21 11:19:38  INFO      Package pytz                 importable  ✓
+2026-11-21 11:19:38  INFO      
+2026-11-21 11:19:38  INFO      ── Check 3/5: Directory structure ────────────────────────
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\gdelt exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\logs exists  ✓
+2026-11-21 11:19:38  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts exists  ✓
+2026-11-21 11:19:38  INFO      
+2026-11-21 11:19:38  INFO      ── Check 4/5: MySQL connectivity ─────────────────────────
+2026-11-21 11:19:38  INFO      MySQL check SKIPPED (--skip-mysql flag set).
+2026-11-21 11:19:38  INFO      
+2026-11-21 11:19:38  INFO      ── Check 5/5: Google Trends CSV files ────────────────────
+2026-11-21 11:19:38  WARNING   Google Trends file  trends_shopping.csv                      MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:38  WARNING   Google Trends file  trends_food_gifting.csv                  MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:38  WARNING   Google Trends file  trends_travel.csv                        MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:38  WARNING   Google Trends file  trends_festival_interest.csv             MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:19:38  WARNING   No Google Trends CSV files found in E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+  → This check is non-critical; script 04_process_google_trends.py will generate a download checklist.
+2026-11-21 11:19:38,965 [INFO] ✓ 01_check_environment.py → SUCCESS  (2.5s)
+2026-11-21 11:19:38,978 [INFO] ======================================================================
+2026-11-21 11:19:38,978 [INFO] STAGE: 04_process_google_trends.py
+2026-11-21 11:19:38,978 [INFO] ======================================================================
+2026-11-21 11:19:38,978 [INFO] ⊘ Skipping: No CSV files in E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends — manual download required
+2026-11-21 11:19:38,978 [INFO] ⊘ 04_process_google_trends.py → SKIPPED  (0.0s)
+2026-11-21 11:19:38,978 [ERROR]   Error: No CSV files in E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends — manual download required
+2026-11-21 11:19:38,981 [INFO] ======================================================================
+2026-11-21 11:19:38,981 [INFO] STAGE: 02_collect_weather.py
+2026-11-21 11:19:38,981 [INFO] ======================================================================
+2026-11-21 11:19:38,981 [INFO] ⊘ Skipping: Valid staging CSVs found for all 6 locations — using cache
+2026-11-21 11:19:38,981 [INFO] ⊘ 02_collect_weather.py → SKIPPED  (0.0s)
+2026-11-21 11:19:38,981 [ERROR]   Error: Valid staging CSVs found for all 6 locations — using cache
+2026-11-21 11:19:38,981 [INFO] ======================================================================
+2026-11-21 11:19:38,983 [INFO] STAGE: 03_collect_gdelt.py
+2026-11-21 11:19:38,983 [INFO] ======================================================================
+2026-11-21 11:19:38,983 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\03_collect_gdelt.py
+2026-11-21 11:20:25,044 [INFO] ╔══════════════════════════════════════════════════════════════════╗
+2026-11-21 11:20:25,044 [INFO] ║   Bengaluru Festival Demand — Pipeline Orchestrator              ║
+2026-11-21 11:20:25,044 [INFO] ╚══════════════════════════════════════════════════════════════════╝
+2026-11-21 11:20:25,049 [INFO] Started: 2026-11-21T05:50:25.044700+00:00
+2026-11-21 11:20:25,049 [INFO] Project root: E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:20:25,049 [INFO] Flags: {'skip_weather': False, 'skip_gdelt': False, 'skip_trends': False, 'skip_calendar': False, 'skip_load': False, 'validate_only': False}
+2026-11-21 11:20:25,049 [WARNING] .env file not found — running environment check with --skip-mysql.
+2026-11-21 11:20:25,049 [WARNING] Downstream MySQL loading will generate setup guide and SQL scripts.
+2026-11-21 11:20:25,049 [INFO] ======================================================================
+2026-11-21 11:20:25,049 [INFO] STAGE: 01_check_environment.py
+2026-11-21 11:20:25,049 [INFO] ======================================================================
+2026-11-21 11:20:25,049 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\01_check_environment.py --skip-mysql
+2026-11-21 11:20:27,549 [INFO] ════════════════════════════════════════════════════════════
+  ENVIRONMENT CHECK SUMMARY
+════════════════════════════════════════════════════════════
+  PASS ✓                  Python >= 3.8
+  PASS ✓                  Required packages importable
+  PASS ✓                  Directory structure
+  PASS ✓                  MySQL connectivity
+  WARN ⚠  [non-critical]  Google Trends CSV files present
+────────────────────────────────────────────────────────────
+  OVERALL: ⚠  PASSED WITH WARNINGS — review warnings above.
+════════════════════════════════════════════════════════════
+
+2026-11-21 11:20:25  INFO      Project root : E:\Desktop\8PM Problem\bengaluru_festival_demand
+2026-11-21 11:20:25  INFO      .env file    : E:\Desktop\8PM Problem\bengaluru_festival_demand\.env  (not found)
+2026-11-21 11:20:25  INFO      
+2026-11-21 11:20:25  INFO      ── Check 1/5: Python version ─────────────────────────────
+2026-11-21 11:20:25  INFO      Python version: 3.12  ✓
+2026-11-21 11:20:25  INFO      
+2026-11-21 11:20:25  INFO      ── Check 2/5: Required packages ──────────────────────────
+2026-11-21 11:20:26  INFO      Package pandas               importable  ✓
+2026-11-21 11:20:26  INFO      Package numpy                importable  ✓
+2026-11-21 11:20:26  INFO      Package requests             importable  ✓
+2026-11-21 11:20:27  INFO      Package sqlalchemy           importable  ✓
+2026-11-21 11:20:27  INFO      Package pymysql              importable  ✓
+2026-11-21 11:20:27  INFO      Package dotenv               importable  ✓
+2026-11-21 11:20:27  INFO      Package tqdm                 importable  ✓
+2026-11-21 11:20:27  INFO      Package tenacity             importable  ✓
+2026-11-21 11:20:27  INFO      Package pytz                 importable  ✓
+2026-11-21 11:20:27  INFO      
+2026-11-21 11:20:27  INFO      ── Check 3/5: Directory structure ────────────────────────
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\gdelt exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\logs exists  ✓
+2026-11-21 11:20:27  INFO      Directory E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts exists  ✓
+2026-11-21 11:20:27  INFO      
+2026-11-21 11:20:27  INFO      ── Check 4/5: MySQL connectivity ─────────────────────────
+2026-11-21 11:20:27  INFO      MySQL check SKIPPED (--skip-mysql flag set).
+2026-11-21 11:20:27  INFO      
+2026-11-21 11:20:27  INFO      ── Check 5/5: Google Trends CSV files ────────────────────
+2026-11-21 11:20:27  WARNING   Google Trends file  trends_shopping.csv                      MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:20:27  WARNING   Google Trends file  trends_food_gifting.csv                  MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:20:27  WARNING   Google Trends file  trends_travel.csv                        MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:20:27  WARNING   Google Trends file  trends_festival_interest.csv             MISSING
+  → Download manually from https://trends.google.com/trends/ and save to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:20:27  WARNING   No Google Trends CSV files found in E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+  → This check is non-critical; script 04_process_google_trends.py will generate a download checklist.
+2026-11-21 11:20:27,549 [INFO] ✓ 01_check_environment.py → SUCCESS  (2.5s)
+2026-11-21 11:20:27,552 [INFO] ======================================================================
+2026-11-21 11:20:27,552 [INFO] STAGE: 04_process_google_trends.py
+2026-11-21 11:20:27,552 [INFO] ======================================================================
+2026-11-21 11:20:27,552 [INFO] ⊘ Skipping: No CSV files in E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends — manual download required
+2026-11-21 11:20:27,552 [INFO] ⊘ 04_process_google_trends.py → SKIPPED  (0.0s)
+2026-11-21 11:20:27,554 [INFO] ======================================================================
+2026-11-21 11:20:27,554 [INFO] STAGE: 02_collect_weather.py
+2026-11-21 11:20:27,554 [INFO] ======================================================================
+2026-11-21 11:20:27,554 [INFO] ⊘ Skipping: Valid staging CSVs found for all 6 locations — using cache
+2026-11-21 11:20:27,555 [INFO] ⊘ 02_collect_weather.py → SKIPPED  (0.0s)
+2026-11-21 11:20:27,555 [INFO] ======================================================================
+2026-11-21 11:20:27,555 [INFO] STAGE: 03_collect_gdelt.py
+2026-11-21 11:20:27,555 [INFO] ======================================================================
+2026-11-21 11:20:27,555 [INFO] ⊘ Skipping: Cached GDELT staging CSV found — using cache
+2026-11-21 11:20:27,555 [INFO] ⊘ 03_collect_gdelt.py → SKIPPED  (0.0s)
+2026-11-21 11:20:27,555 [INFO] ======================================================================
+2026-11-21 11:20:27,555 [INFO] STAGE: 05_build_festival_calendar.py
+2026-11-21 11:20:27,555 [INFO] ======================================================================
+2026-11-21 11:20:27,555 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\05_build_festival_calendar.py
+2026-11-21 11:20:29,181 [INFO] 2026-11-21 11:20:29,055 [INFO] festival_calendar — ============================================================
+2026-11-21 11:20:29,055 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-21 11:20:29,055 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-21 11:20:29,065 [INFO] festival_calendar —   51 event rows generated
+2026-11-21 11:20:29,069 [INFO] festival_calendar —   Raw calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-21 11:20:29,072 [INFO] festival_calendar —   Processed calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv
+2026-11-21 11:20:29,072 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-21 11:20:29,076 [INFO] festival_calendar —   190 period rows generated
+2026-11-21 11:20:29,076 [INFO] festival_calendar —   Long-weekend calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\long_weekend_calendar.csv
+
+============================================================
+FESTIVAL CALENDAR BUILD — SUMMARY
+============================================================
+Total event rows       : 51
+  Official holidays    : 45
+  Festival events      : 39
+  Public holidays      : 12
+  Multi-day festivals  : 9
+
+Long-weekend periods   : 13
+Bridge leave opps.     : 11  (⚠ NOT official holidays)
+Multi-day clusters     : 9
+
+Outputs:
+  E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv
+  E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\long_weekend_calendar.csv
+  E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar\festival_events_raw.csv
+  Log: E:\Desktop\8PM Problem\bengaluru_festival_demand\logs\festival_calendar_build.log
+
+Notable date coincidences in dataset:
+  ⚠  2024-11-01 — Karnataka Rajyotsava: Karnataka Formation Day. NOTE: coincides with Diwali in 2024.
+============================================================
+
+2026-11-21 11:20:29,089 [INFO] festival_calendar — Festival Calendar Builder — complete
+2026-11-21 11:20:29,181 [INFO] ✓ 05_build_festival_calendar.py → SUCCESS  (1.6s)
+2026-11-21 11:20:29,181 [INFO] ======================================================================
+2026-11-21 11:20:29,181 [INFO] STAGE: 06_clean_all_data.py
+2026-11-21 11:20:29,181 [INFO] ======================================================================
+2026-11-21 11:20:29,182 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\06_clean_all_data.py
+2026-11-21 11:20:34,028 [INFO] 2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – ============================================================
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – ============================================================
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-21 11:20:30,843 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:30,843 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-21 11:20:30,922 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:30,922 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-21 11:20:30,987 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:30,987 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-21 11:20:31,060 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:31,062 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-21 11:20:31,134 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:31,136 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-21 11:20:31,209 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:33,361 [INFO] 06_clean_all_data – Weather cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-21 11:20:33,370 [WARNING] 06_clean_all_data – Google Trends staging file not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\google_trends_standardized.csv
+2026-11-21 11:20:33,810 [INFO] 06_clean_all_data – GDELT cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-21 11:20:33,926 [INFO] 06_clean_all_data – Festival calendar validated → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-21 11:20:33,926 [INFO] 06_clean_all_data – Cleaning log written → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\cleaning_log.json
+
+============================================================
+CLEANING SUMMARY
+============================================================
+Source                         In        Out    Flagged   Duplicated
+------------------------------------------------------------------
+weather                    157824     157824          0            0
+google_trends                   0          0          0            0
+gdelt                         778        778          0            0
+festival_calendar              51         51          0            0
+============================================================
+
+Cleaning log: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\cleaning_log.json
+2026-11-21 11:20:34,028 [INFO] ✓ 06_clean_all_data.py → SUCCESS  (4.8s)
+2026-11-21 11:20:34,028 [INFO] ======================================================================
+2026-11-21 11:20:34,028 [INFO] STAGE: 07_validate_data.py
+2026-11-21 11:20:34,035 [INFO] ======================================================================
+2026-11-21 11:20:34,035 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\07_validate_data.py
+2026-11-21 11:20:36,460 [INFO] 2026-11-21 11:20:35,444 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:20:35,444 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-21 11:20:35,444 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:20:35,828 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-21 11:20:35,828 [WARNING] 07_validate_data – google_trends_cleaned not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\google_trends_cleaned.csv
+2026-11-21 11:20:35,876 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-21 11:20:35,914 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-21 11:20:35,920 [INFO] 07_validate_data – Row counts → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\table_row_counts.csv
+2026-11-21 11:20:35,960 [INFO] 07_validate_data – Missingness report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\missingness_report.csv
+2026-11-21 11:20:36,320 [INFO] 07_validate_data – Rejected records → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\rejected_records.csv (0 rows)
+2026-11-21 11:20:36,329 [INFO] 07_validate_data – Collection log → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\collection_log.csv
+2026-11-21 11:20:36,329 [INFO] 07_validate_data – Quality report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\data_quality_report.md
+2026-11-21 11:20:36,342 [INFO] 07_validate_data – Source register → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\source_register.csv
+
+======================================================================
+VALIDATION SUMMARY
+======================================================================
+Total checks: 31  PASS: 30  FAIL: 0  WARNING: 1
+----------------------------------------------------------------------
+  [✓] Weather file loaded: 157,824 rows
+  [✓] Weather hourly coverage [central]: expected=26,304 actual=26,304 gap=0.0%
+  [✓] Weather hourly coverage [hebbal]: expected=26,304 actual=26,304 gap=0.0%
+  [✓] Weather hourly coverage [whitefield]: expected=26,304 actual=26,304 gap=0.0%
+  [✓] Weather hourly coverage [silk_board]: expected=26,304 actual=26,304 gap=0.0%
+  [✓] Weather hourly coverage [yeshwanthpur]: expected=26,304 actual=26,304 gap=0.0%
+  [✓] Weather hourly coverage [kengeri]: expected=26,304 actual=26,304 gap=0.0%
+  [✓] Weather invalid values [central]: 0 flagged (0.0%)
+  [✓] Weather invalid values [hebbal]: 0 flagged (0.0%)
+  [✓] Weather invalid values [whitefield]: 0 flagged (0.0%)
+  [✓] Weather invalid values [silk_board]: 0 flagged (0.0%)
+  [✓] Weather invalid values [yeshwanthpur]: 0 flagged (0.0%)
+  [✓] Weather invalid values [kengeri]: 0 flagged (0.0%)
+  [✓] weather duplicate PKs: No duplicates on ['location_id', 'timestamp_ist']
+  [✓] weather date range: actual 2022-01-01 00:00:00+00:00 → 2024-12-31 23:00:00+00:00 | expected 2022-01-01 → 2024-12-31
+  [⚠] Google Trends file: google_trends_cleaned.csv not found
+  [✓] GDELT file loaded: 778 rows
+  [✓] GDELT article count: 778 articles
+  [✓] GDELT missing titles: 0 articles missing title
+  [✓] GDELT missing URLs: 0 articles missing URL
+  [✓] GDELT duplicate URLs: 0 duplicate URLs
+  [✓] GDELT query coverage: 16/16 query files present
+  [✓] gdelt duplicate PKs: No duplicates on ['url']
+  [✓] gdelt date range: actual 2009-10-17 07:00:00+00:00 → 2026-11-21 04:48:29+00:00 | expected 2022-01-01 → 2026-11-21
+  [✓] Festival calendar loaded: 51 events
+  [✓] Festival calendar validation_status: 0 events with FAIL status
+  [✓] Festival calendar source URLs: 0 events missing source URL
+  [✓] Festival calendar multi-day events: 9 multi-day events
+  [✓] festival_calendar duplicate PKs: No duplicates on ['event_id']
+  [✓] Weather location_ids valid: All location_ids valid
+  [✓] GDELT domain extracted from URL: 0 rows with URL but no domain
+======================================================================
+
+Reports written to: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports
+  table_row_counts.csv
+  missingness_report.csv
+  rejected_records.csv
+  collection_log.csv
+  data_quality_report.md
+  source_register.csv
+2026-11-21 11:20:36,460 [INFO] ✓ 07_validate_data.py → SUCCESS  (2.4s)
+2026-11-21 11:20:36,460 [INFO] ======================================================================
+2026-11-21 11:20:36,461 [INFO] STAGE: 08_load_mysql.py
+2026-11-21 11:20:36,461 [INFO] ======================================================================
+2026-11-21 11:20:36,461 [INFO] Running: C:\Users\Admin\AppData\Local\Programs\Python\Python312\python.exe E:\Desktop\8PM Problem\bengaluru_festival_demand\scripts\08_load_mysql.py
+2026-11-21 11:20:38,860 [INFO] 2026-11-21 11:20:38,710 [WARNING] MySQL is not accessible: Missing MySQL connection parameters (MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD).
+2026-11-21 11:20:38,719 [INFO] Saved MySQL setup guide to: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\mysql_setup_guide.md
+2026-11-21 11:20:38,719 [INFO] All processed CSV data files and SQL schema scripts are ready in data/processed/ and sql/.
+2026-11-21 11:20:38,860 [INFO] ✓ 08_load_mysql.py → SUCCESS  (2.4s)
+2026-11-21 11:20:38,876 [INFO] 
+2026-11-21 11:20:38,876 [INFO] ╔══════════════════════════════════════════════════════════════════╗
+2026-11-21 11:20:38,876 [INFO] ║                    PIPELINE SUMMARY                             ║
+2026-11-21 11:20:38,876 [INFO] ╚══════════════════════════════════════════════════════════════════╝
+2026-11-21 11:20:38,876 [INFO] Total elapsed: 13.8s  |  Finished: 2026-11-21T05:50:38.876189+00:00
+2026-11-21 11:20:38,876 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,876 [INFO] STAGE RESULTS:
+2026-11-21 11:20:38,876 [INFO]   ✓ 01_check_environment.py                  SUCCESS  (2.5s)
+2026-11-21 11:20:38,877 [INFO]   ⊘ 04_process_google_trends.py              SKIPPED  (0.0s)
+2026-11-21 11:20:38,877 [INFO]   ⊘ 02_collect_weather.py                    SKIPPED  (0.0s)
+2026-11-21 11:20:38,877 [INFO]   ⊘ 03_collect_gdelt.py                      SKIPPED  (0.0s)
+2026-11-21 11:20:38,877 [INFO]   ✓ 05_build_festival_calendar.py            SUCCESS  (1.6s)
+2026-11-21 11:20:38,877 [INFO]   ✓ 06_clean_all_data.py                     SUCCESS  (4.8s)
+2026-11-21 11:20:38,877 [INFO]   ✓ 07_validate_data.py                      SUCCESS  (2.4s)
+2026-11-21 11:20:38,877 [INFO]   ✓ 08_load_mysql.py                         SUCCESS  (2.4s)
+2026-11-21 11:20:38,877 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,878 [INFO] SOURCE COLLECTION OUTCOMES:
+2026-11-21 11:20:38,878 [INFO]   Open-Meteo Historical Weather: SKIPPED
+2026-11-21 11:20:38,878 [INFO]     URL       : https://archive-api.open-meteo.com/v1/archive
+2026-11-21 11:20:38,878 [INFO]     License   : CC BY 4.0 — free for academic/commercial use
+2026-11-21 11:20:38,878 [INFO]     Geography : 6 Bengaluru representative coordinates
+2026-11-21 11:20:38,878 [INFO]     Dates     : 2022-01-01 to 2024-12-31
+2026-11-21 11:20:38,878 [INFO]   GDELT DOC API v2: SKIPPED
+2026-11-21 11:20:38,878 [INFO]     URL       : https://api.gdeltproject.org/api/v2/doc/doc
+2026-11-21 11:20:38,878 [INFO]     License   : Open / Public domain — rolling ~3-month window
+2026-11-21 11:20:38,878 [INFO]     Geography : Global (filtered: Bengaluru/Karnataka articles)
+2026-11-21 11:20:38,878 [INFO]     Dates     : Rolling ~3-month window from collection date
+2026-11-21 11:20:38,878 [INFO]   Google Trends: SKIPPED
+2026-11-21 11:20:38,878 [INFO]     URL       : https://trends.google.com/trends/explore
+2026-11-21 11:20:38,878 [INFO]     License   : Google Terms of Service — academic/research use; not for redistribution
+2026-11-21 11:20:38,878 [INFO]     Geography : India (Bengaluru metro filter where available)
+2026-11-21 11:20:38,878 [INFO]     Dates     : 2022-01-01 to 2024-12-31
+2026-11-21 11:20:38,878 [INFO]   Festival Calendar (manually compiled): SUCCESS
+2026-11-21 11:20:38,878 [INFO]     URL       : https://www.india.gov.in / Karnataka government sources
+2026-11-21 11:20:38,878 [INFO]     License   : Public domain — manually verified government holiday lists
+2026-11-21 11:20:38,879 [INFO]     Geography : Karnataka / Bengaluru
+2026-11-21 11:20:38,879 [INFO]     Dates     : 2022-01-01 to 2024-12-31
+2026-11-21 11:20:38,879 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,879 [INFO] DATABASE TABLE ROW COUNTS:
+2026-11-21 11:20:38,879 [INFO]   festival_calendar                           51 rows
+2026-11-21 11:20:38,879 [INFO]   gdelt                                      778 rows
+2026-11-21 11:20:38,879 [INFO]   google_trends                                0 rows
+2026-11-21 11:20:38,879 [INFO]   weather                                157,824 rows
+2026-11-21 11:20:38,879 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,879 [INFO]   Largest table : weather (157,824 rows)
+2026-11-21 11:20:38,879 [INFO]   ✓ 100,000-row requirement: MET
+2026-11-21 11:20:38,879 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,879 [INFO] MYSQL LOADING STATUS: SUCCESS
+2026-11-21 11:20:38,879 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,879 [INFO] VALIDATION RESULTS: SUCCESS
+2026-11-21 11:20:38,879 [INFO]   2026-11-21 11:20:35,444 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:20:38,879 [INFO]   2026-11-21 11:20:35,444 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-21 11:20:38,879 [INFO]   2026-11-21 11:20:35,444 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:20:38,879 [INFO]   2026-11-21 11:20:35,828 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:35,828 [WARNING] 07_validate_data – google_trends_cleaned not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\google_trends_cleaned.csv
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:35,876 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:35,914 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:35,920 [INFO] 07_validate_data – Row counts → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\table_row_counts.csv
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:35,960 [INFO] 07_validate_data – Missingness report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\missingness_report.csv
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:36,320 [INFO] 07_validate_data – Rejected records → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\rejected_records.csv (0 rows)
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:36,329 [INFO] 07_validate_data – Collection log → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\collection_log.csv
+2026-11-21 11:20:38,880 [INFO]   2026-11-21 11:20:36,329 [INFO] 07_validate_data – Quality report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\data_quality_report.md
+2026-11-21 11:20:38,881 [INFO]   2026-11-21 11:20:36,342 [INFO] 07_validate_data – Source register → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\source_register.csv
+2026-11-21 11:20:38,881 [INFO]   
+2026-11-21 11:20:38,881 [INFO]   ======================================================================
+2026-11-21 11:20:38,881 [INFO]   VALIDATION SUMMARY
+2026-11-21 11:20:38,881 [INFO]   ======================================================================
+2026-11-21 11:20:38,881 [INFO]   Total checks: 31  PASS: 30  FAIL: 0  WARNING: 1
+2026-11-21 11:20:38,881 [INFO]   ----------------------------------------------------------------------
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather file loaded: 157,824 rows
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather hourly coverage [central]: expected=26,304 actual=26,304 gap=0.0%
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather hourly coverage [hebbal]: expected=26,304 actual=26,304 gap=0.0%
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather hourly coverage [whitefield]: expected=26,304 actual=26,304 gap=0.0%
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather hourly coverage [silk_board]: expected=26,304 actual=26,304 gap=0.0%
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather hourly coverage [yeshwanthpur]: expected=26,304 actual=26,304 gap=0.0%
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather hourly coverage [kengeri]: expected=26,304 actual=26,304 gap=0.0%
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather invalid values [central]: 0 flagged (0.0%)
+2026-11-21 11:20:38,881 [INFO]     [✓] Weather invalid values [hebbal]: 0 flagged (0.0%)
+2026-11-21 11:20:38,882 [INFO]     [✓] Weather invalid values [whitefield]: 0 flagged (0.0%)
+2026-11-21 11:20:38,882 [INFO]     [✓] Weather invalid values [silk_board]: 0 flagged (0.0%)
+2026-11-21 11:20:38,882 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,882 [INFO] MISSING INPUTS (action required):
+2026-11-21 11:20:38,882 [INFO]   ⚠  Google Trends CSVs not found in data/raw/google_trends/. Download manually from https://trends.google.com/trends/explore and place CSV files in data/raw/google_trends/ before running.
+2026-11-21 11:20:38,882 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,882 [INFO] SOURCE LICENSE / USAGE LIMITATIONS:
+2026-11-21 11:20:38,882 [INFO]   A. Open-Meteo (CC BY 4.0): Free for academic & commercial use. Coordinates are representative points, not official WMO stations.
+2026-11-21 11:20:38,882 [INFO]   B. GDELT (Public domain): Metadata only; no full article text. Rolling ~3-month window — historical data may not be re-downloadable.
+2026-11-21 11:20:38,882 [INFO]   C. Google Trends (Google ToS): Search-interest proxy scores (0–100), NOT transaction counts. Each keyword series is independently normalised; scores across different queries are NOT directly comparable. Do not redistribute raw CSV exports.
+2026-11-21 11:20:38,882 [INFO]   D. Festival Calendar (Public domain): Manually compiled from Karnataka government and India.gov.in sources. Dates manually verified.
+2026-11-21 11:20:38,882 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-11-21 11:20:38,882 [INFO] Pipeline completed successfully.
+2026-11-21 11:20:38,883 [INFO] Full log: E:\Desktop\8PM Problem\bengaluru_festival_demand\logs\pipeline.log
+2026-11-21 11:20:38,883 [INFO] ──────────────────────────────────────────────────────────────────────

@@ -1,0 +1,40 @@
+2026-11-21 11:18:09,409 [INFO] 06_clean_all_data – ============================================================
+2026-11-21 11:18:09,409 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-21 11:18:09,410 [INFO] 06_clean_all_data – ============================================================
+2026-11-21 11:18:09,410 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-21 11:18:09,573 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-21 11:18:09,574 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-21 11:18:09,680 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-21 11:18:09,688 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-21 11:18:09,863 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-21 11:18:09,864 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-21 11:18:09,963 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-21 11:18:09,973 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-21 11:18:10,124 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-21 11:18:10,125 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-21 11:18:10,212 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-21 11:18:12,490 [INFO] 06_clean_all_data – Weather cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-21 11:18:12,504 [WARNING] 06_clean_all_data – Google Trends staging file not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\google_trends_standardized.csv
+2026-11-21 11:18:13,030 [INFO] 06_clean_all_data – GDELT cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-21 11:18:13,140 [INFO] 06_clean_all_data – Festival calendar validated → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-21 11:18:13,145 [INFO] 06_clean_all_data – Cleaning log written → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\cleaning_log.json
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – ============================================================
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – ============================================================
+2026-11-21 11:20:30,743 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-21 11:20:30,843 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:30,843 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-21 11:20:30,922 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:30,922 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-21 11:20:30,987 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:30,987 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-21 11:20:31,060 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:31,062 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-21 11:20:31,134 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:31,136 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-21 11:20:31,209 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-21 11:20:33,361 [INFO] 06_clean_all_data – Weather cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-21 11:20:33,370 [WARNING] 06_clean_all_data – Google Trends staging file not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\google_trends_standardized.csv
+2026-11-21 11:20:33,810 [INFO] 06_clean_all_data – GDELT cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-21 11:20:33,926 [INFO] 06_clean_all_data – Festival calendar validated → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-21 11:20:33,926 [INFO] 06_clean_all_data – Cleaning log written → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\cleaning_log.json

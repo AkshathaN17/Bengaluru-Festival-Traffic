@@ -1,0 +1,40 @@
+{
+  "script": "03_collect_gdelt.py",
+  "source": "GDELT DOC API v2 / Google News RSS (fallback)",
+  "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+  "api_documentation": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+  "content_note": "METADATA ONLY. This dataset contains article titles, URLs, and publication dates. Full article text is NOT available through this API and has NOT been collected or fabricated.",
+  "queries": [
+    "Bengaluru Diwali shopping",
+    "Bangalore Diwali traffic",
+    "Bengaluru Ganesh Chaturthi",
+    "Bengaluru Durga Puja",
+    "Bengaluru Dasara",
+    "Bengaluru festival travel",
+    "Bengaluru holiday travel",
+    "Bengaluru long weekend",
+    "Bengaluru market festival",
+    "Bengaluru traffic festival",
+    "Bengaluru restaurant festival",
+    "Bangalore traffic",
+    "Karnataka festival travel",
+    "Bengaluru Ugadi",
+    "Bengaluru Sankranti",
+    "Bangalore Diwali"
+  ],
+  "total_queries": 16,
+  "total_articles": 778,
+  "unique_urls": 778,
+  "published_at_min": "2009-10-17T07:00:00",
+  "published_at_max": "2026-11-21T04:48:29",
+  "failed_queries": [],
+  "sources_used": [
+    "GOOGLE_NEWS_RSS"
+  ],
+  "collection_timestamp": "2026-11-21T05:47:41.494792+00:00",
+  "output_csv": "E:\\Desktop\\8PM Problem\\bengaluru_festival_demand\\data\\staging\\gdelt_articles.csv",
+  "max_records_per_query": 250,
+  "rate_limit_sleep_s": 2,
+  "retry_attempts": 3,
+  "retry_wait_s": 30
+}

@@ -1,0 +1,20 @@
+2026-11-21 11:11:48,985 [INFO] festival_calendar — ============================================================
+2026-11-21 11:11:48,985 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-21 11:11:48,987 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-21 11:11:49,118 [INFO] festival_calendar —   51 event rows generated
+2026-11-21 11:11:49,141 [INFO] festival_calendar —   Raw calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-21 11:11:49,145 [INFO] festival_calendar —   Processed calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv
+2026-11-21 11:11:49,145 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-21 11:11:49,167 [INFO] festival_calendar —   190 period rows generated
+2026-11-21 11:11:49,172 [INFO] festival_calendar —   Long-weekend calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\long_weekend_calendar.csv
+2026-11-21 11:11:49,181 [INFO] festival_calendar — Festival Calendar Builder — complete
+2026-11-21 11:20:29,055 [INFO] festival_calendar — ============================================================
+2026-11-21 11:20:29,055 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-21 11:20:29,055 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-21 11:20:29,065 [INFO] festival_calendar —   51 event rows generated
+2026-11-21 11:20:29,069 [INFO] festival_calendar —   Raw calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-21 11:20:29,072 [INFO] festival_calendar —   Processed calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv
+2026-11-21 11:20:29,072 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-21 11:20:29,076 [INFO] festival_calendar —   190 period rows generated
+2026-11-21 11:20:29,076 [INFO] festival_calendar —   Long-weekend calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\long_weekend_calendar.csv
+2026-11-21 11:20:29,089 [INFO] festival_calendar — Festival Calendar Builder — complete

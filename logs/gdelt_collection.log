@@ -1,0 +1,98 @@
+2026-11-21 11:15:58,194 [INFO] gdelt_collector — ============================================================
+2026-11-21 11:15:58,196 [INFO] gdelt_collector —   Bengaluru Festival Demand — GDELT Collector
+2026-11-21 11:15:58,197 [INFO] gdelt_collector — ============================================================
+2026-11-21 11:15:58,197 [INFO] gdelt_collector —   Queries:     16
+2026-11-21 11:15:58,197 [INFO] gdelt_collector —   Date range:  20260823 → 20261121
+2026-11-21 11:15:58,197 [INFO] gdelt_collector —   Force fetch: False
+2026-11-21 11:15:58,197 [INFO] gdelt_collector — ============================================================
+2026-11-21 11:15:58,198 [INFO] gdelt_collector — Collection window: 20260823000000 → 20261121000000  |  16 queries  |  force_refresh=False
+2026-11-21 11:15:58,199 [INFO] gdelt_collector — [1/16] Querying GDELT DOC API: 'Bengaluru Diwali shopping'
+2026-11-21 11:16:13,167 [ERROR] gdelt_collector — HTTP 429 for query 'Bengaluru Diwali shopping'
+2026-11-21 11:16:13,181 [WARNING] gdelt_collector —   API failure #1: HTTP 429 for query 'Bengaluru Diwali shopping'
+2026-11-21 11:16:13,181 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru Diwali shopping'
+2026-11-21 11:16:13,182 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20Diwali%20shopping&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:16:14,462 [INFO] gdelt_collector —   → 35 raw articles, 35 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:16:16,464 [INFO] gdelt_collector — [2/16] Querying GDELT DOC API: 'Bangalore Diwali traffic'
+2026-11-21 11:16:28,533 [ERROR] gdelt_collector — HTTP 429 for query 'Bangalore Diwali traffic'
+2026-11-21 11:16:28,541 [WARNING] gdelt_collector —   API failure #2: HTTP 429 for query 'Bangalore Diwali traffic'
+2026-11-21 11:16:28,542 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bangalore Diwali traffic'
+2026-11-21 11:16:28,542 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bangalore%20Diwali%20traffic&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:16:29,810 [INFO] gdelt_collector —   → 35 raw articles, 35 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:16:31,814 [INFO] gdelt_collector — [3/16] Querying GDELT DOC API: 'Bengaluru Ganesh Chaturthi'
+2026-11-21 11:16:43,791 [ERROR] gdelt_collector — HTTP 429 for query 'Bengaluru Ganesh Chaturthi'
+2026-11-21 11:16:43,798 [WARNING] gdelt_collector —   API failure #3: HTTP 429 for query 'Bengaluru Ganesh Chaturthi'
+2026-11-21 11:16:43,798 [WARNING] gdelt_collector —   3 consecutive API failures — switching to Google News RSS fallback for remaining queries. Fallback data tagged source='GOOGLE_NEWS_RSS'.
+2026-11-21 11:16:43,799 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru Ganesh Chaturthi'
+2026-11-21 11:16:43,799 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20Ganesh%20Chaturthi&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:16:44,980 [INFO] gdelt_collector —   → 56 raw articles, 56 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:16:46,989 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru Durga Puja'
+2026-11-21 11:16:46,989 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20Durga%20Puja&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:16:48,273 [INFO] gdelt_collector —   → 59 raw articles, 59 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:16:53,274 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru Dasara'
+2026-11-21 11:16:53,274 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20Dasara&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:16:54,363 [INFO] gdelt_collector —   → 51 raw articles, 51 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:16:56,372 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru festival travel'
+2026-11-21 11:16:56,372 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20festival%20travel&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:16:57,489 [INFO] gdelt_collector —   → 75 raw articles, 75 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:16:59,490 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru holiday travel'
+2026-11-21 11:16:59,490 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20holiday%20travel&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:00,946 [INFO] gdelt_collector —   → 34 raw articles, 34 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:02,947 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru long weekend'
+2026-11-21 11:17:02,947 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20long%20weekend&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:04,258 [INFO] gdelt_collector —   → 59 raw articles, 59 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:09,261 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru market festival'
+2026-11-21 11:17:09,263 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20market%20festival&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:10,260 [INFO] gdelt_collector —   → 32 raw articles, 32 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:12,261 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru traffic festival'
+2026-11-21 11:17:12,263 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20traffic%20festival&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:13,397 [INFO] gdelt_collector —   → 35 raw articles, 35 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:15,405 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru restaurant festival'
+2026-11-21 11:17:15,405 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20restaurant%20festival&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:16,529 [INFO] gdelt_collector —   → 49 raw articles, 49 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:18,531 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bangalore traffic'
+2026-11-21 11:17:18,532 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bangalore%20traffic&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:20,064 [INFO] gdelt_collector —   → 76 raw articles, 76 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:25,075 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Karnataka festival travel'
+2026-11-21 11:17:25,075 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Karnataka%20festival%20travel&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:26,679 [INFO] gdelt_collector —   → 76 raw articles, 76 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:28,681 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru Ugadi'
+2026-11-21 11:17:28,681 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20Ugadi&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:30,157 [INFO] gdelt_collector —   → 54 raw articles, 54 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:32,159 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bengaluru Sankranti'
+2026-11-21 11:17:32,159 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bengaluru%20Sankranti&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:33,230 [INFO] gdelt_collector —   → 54 raw articles, 54 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:35,231 [INFO] gdelt_collector —   [FALLBACK] Google News RSS for 'Bangalore Diwali'
+2026-11-21 11:17:35,231 [INFO] gdelt_collector — [FALLBACK] Fetching Google News RSS: https://news.google.com/rss/search?q=Bangalore%20Diwali&hl=en-IN&gl=IN&ceid=IN:en
+2026-11-21 11:17:36,388 [INFO] gdelt_collector —   → 50 raw articles, 50 rows, source=GOOGLE_NEWS_RSS
+2026-11-21 11:17:41,457 [INFO] gdelt_collector — Deduplication: 830 → 778 rows (52 dupes removed)
+2026-11-21 11:17:41,484 [INFO] gdelt_collector — Saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\gdelt_articles.csv  (778 rows)
+2026-11-21 11:17:41,494 [INFO] gdelt_collector — Saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\gdelt\collection_log.json
+2026-11-21 11:17:41,502 [INFO] gdelt_collector — Saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\gdelt\metadata.json
+2026-11-21 11:19:40,881 [INFO] gdelt_collector — ============================================================
+2026-11-21 11:19:40,881 [INFO] gdelt_collector —   Bengaluru Festival Demand — GDELT Collector
+2026-11-21 11:19:40,881 [INFO] gdelt_collector — ============================================================
+2026-11-21 11:19:40,881 [INFO] gdelt_collector —   Queries:     16
+2026-11-21 11:19:40,881 [INFO] gdelt_collector —   Date range:  20260823 → 20261121
+2026-11-21 11:19:40,881 [INFO] gdelt_collector —   Force fetch: False
+2026-11-21 11:19:40,881 [INFO] gdelt_collector — ============================================================
+2026-11-21 11:19:40,881 [INFO] gdelt_collector — Collection window: 20260823000000 → 20261121000000  |  16 queries  |  force_refresh=False
+2026-11-21 11:19:40,968 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_diwali_shopping.json (35 articles)
+2026-11-21 11:19:40,995 [INFO] gdelt_collector — [1/16] 'Bengaluru Diwali shopping' — 35 rows (cached)
+2026-11-21 11:19:43,089 [INFO] gdelt_collector — [CACHE HIT] gdelt_bangalore_diwali_traffic.json (35 articles)
+2026-11-21 11:19:43,124 [INFO] gdelt_collector — [2/16] 'Bangalore Diwali traffic' — 35 rows (cached)
+2026-11-21 11:19:45,211 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_ganesh_chaturthi.json (56 articles)
+2026-11-21 11:19:45,260 [INFO] gdelt_collector — [3/16] 'Bengaluru Ganesh Chaturthi' — 56 rows (cached)
+2026-11-21 11:19:47,347 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_durga_puja.json (59 articles)
+2026-11-21 11:19:47,395 [INFO] gdelt_collector — [4/16] 'Bengaluru Durga Puja' — 59 rows (cached)
+2026-11-21 11:19:49,479 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_dasara.json (51 articles)
+2026-11-21 11:19:49,522 [INFO] gdelt_collector — [5/16] 'Bengaluru Dasara' — 51 rows (cached)
+2026-11-21 11:19:51,614 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_festival_travel.json (75 articles)
+2026-11-21 11:19:51,672 [INFO] gdelt_collector — [6/16] 'Bengaluru festival travel' — 75 rows (cached)
+2026-11-21 11:19:53,762 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_holiday_travel.json (34 articles)
+2026-11-21 11:19:53,794 [INFO] gdelt_collector — [7/16] 'Bengaluru holiday travel' — 34 rows (cached)
+2026-11-21 11:19:55,812 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_long_weekend.json (59 articles)
+2026-11-21 11:19:55,861 [INFO] gdelt_collector — [8/16] 'Bengaluru long weekend' — 59 rows (cached)
+2026-11-21 11:19:57,945 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_market_festival.json (32 articles)
+2026-11-21 11:19:57,978 [INFO] gdelt_collector — [9/16] 'Bengaluru market festival' — 32 rows (cached)
+2026-11-21 11:20:00,001 [INFO] gdelt_collector — [CACHE HIT] gdelt_bengaluru_traffic_festival.json (35 articles)
+2026-11-21 11:20:00,039 [INFO] gdelt_collector — [10/16] 'Bengaluru traffic festival' — 35 rows (cached)

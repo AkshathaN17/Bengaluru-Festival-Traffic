@@ -1,0 +1,37 @@
+{
+  "weather": {
+    "records_in": 157824,
+    "records_out": 157824,
+    "records_flagged": 0,
+    "records_duplicated": 0,
+    "issues_found": []
+  },
+  "google_trends": {
+    "records_in": 0,
+    "records_out": 0,
+    "records_flagged": 0,
+    "records_duplicated": 0,
+    "issues_found": [
+      "Google Trends staging file not found: E:\\Desktop\\8PM Problem\\bengaluru_festival_demand\\data\\staging\\google_trends_standardized.csv"
+    ]
+  },
+  "gdelt": {
+    "records_in": 778,
+    "records_out": 778,
+    "records_flagged": 0,
+    "records_duplicated": 0,
+    "issues_found": []
+  },
+  "festival_calendar": {
+    "records_in": 51,
+    "records_out": 51,
+    "records_flagged": 0,
+    "records_duplicated": 0,
+    "issues_found": []
+  },
+  "_meta": {
+    "run_timestamp": "2026-11-21T05:50:33.926243+00:00",
+    "script": "06_clean_all_data.py",
+    "project": "Bengaluru Festival Demand"
+  }
+}

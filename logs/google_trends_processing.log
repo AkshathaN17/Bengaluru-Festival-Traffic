@@ -1,0 +1,6 @@
+2026-11-21 11:11:59,197 [INFO] google_trends — ============================================================
+2026-11-21 11:11:59,200 [INFO] google_trends — Google Trends Processing — start
+2026-11-21 11:11:59,200 [INFO] google_trends — Scanning: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\google_trends
+2026-11-21 11:11:59,201 [WARNING] google_trends — No .csv files found in data/raw/google_trends/
+2026-11-21 11:11:59,202 [INFO] google_trends — Missing-files report written to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\google_trends_missing.md
+2026-11-21 11:11:59,203 [INFO] google_trends — Exiting with partial-failure status (exit code 2)

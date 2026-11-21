@@ -1,0 +1,26 @@
+2026-11-21 11:18:22,774 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:18:22,774 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-21 11:18:22,774 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:18:23,173 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-21 11:18:23,173 [WARNING] 07_validate_data – google_trends_cleaned not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\google_trends_cleaned.csv
+2026-11-21 11:18:23,214 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-21 11:18:23,247 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-21 11:18:23,307 [INFO] 07_validate_data – Row counts → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\table_row_counts.csv
+2026-11-21 11:18:23,345 [INFO] 07_validate_data – Missingness report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\missingness_report.csv
+2026-11-21 11:18:23,749 [INFO] 07_validate_data – Rejected records → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\rejected_records.csv (0 rows)
+2026-11-21 11:18:23,764 [INFO] 07_validate_data – Collection log → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\collection_log.csv
+2026-11-21 11:18:23,777 [INFO] 07_validate_data – Quality report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\data_quality_report.md
+2026-11-21 11:18:23,783 [INFO] 07_validate_data – Source register → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\source_register.csv
+2026-11-21 11:20:35,444 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:20:35,444 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-21 11:20:35,444 [INFO] 07_validate_data – ============================================================
+2026-11-21 11:20:35,828 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-21 11:20:35,828 [WARNING] 07_validate_data – google_trends_cleaned not found: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\google_trends_cleaned.csv
+2026-11-21 11:20:35,876 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-21 11:20:35,914 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-21 11:20:35,920 [INFO] 07_validate_data – Row counts → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\table_row_counts.csv
+2026-11-21 11:20:35,960 [INFO] 07_validate_data – Missingness report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\missingness_report.csv
+2026-11-21 11:20:36,320 [INFO] 07_validate_data – Rejected records → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\rejected_records.csv (0 rows)
+2026-11-21 11:20:36,329 [INFO] 07_validate_data – Collection log → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\collection_log.csv
+2026-11-21 11:20:36,329 [INFO] 07_validate_data – Quality report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\data_quality_report.md
+2026-11-21 11:20:36,342 [INFO] 07_validate_data – Source register → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\source_register.csv

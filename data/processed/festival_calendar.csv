@@ -1,0 +1,52 @@
+event_id,event_name,event_date,event_type,festival_category,state,official_holiday_flag,start_date,end_date,duration_days,source_url,verification_status,notes,validation_status
+eaf9a369-0d42-47e1-95df-3f98f9d52fc2,Makar Sankranti,2022-01-14,Festival,Hindu,Karnataka,True,2022-01-14,2022-01-14,1,https://www.drikpanchang.com,verified,Solar transit festival. Karnataka state holiday.,PASS
+e93fa943-e832-449a-becf-47724d5b77ec,Republic Day,2022-01-26,Public Holiday,National,Karnataka,True,2022-01-26,2022-01-26,1,https://www.india.gov.in/calendar,verified,National public holiday. Fixed date.,PASS
+135ee235-3340-4bf5-972c-65e1aa977c26,Holi,2022-03-18,Festival,Hindu,Karnataka,False,2022-03-18,2022-03-18,1,https://www.drikpanchang.com,verified,Main Holi day (Dhulandi). Not a Karnataka state holiday but widely observed.,PASS
+dfa79f73-5028-45c3-9ca7-e0fcf1b43a26,Ugadi,2022-04-02,Festival,Hindu,Karnataka,True,2022-04-02,2022-04-02,1,https://www.drikpanchang.com,verified,Karnataka / Telugu New Year. Karnataka state holiday.,PASS
+42b4e334-680f-44c4-98d1-3930a592bca9,Ram Navami,2022-04-10,Festival,Hindu,Karnataka,True,2022-04-10,2022-04-10,1,https://www.drikpanchang.com,verified,Karnataka state holiday.,PASS
+11e5aa77-dddb-4adc-ae82-aa80936428b7,Good Friday,2022-04-15,Festival,Christian,Karnataka,True,2022-04-15,2022-04-15,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+106c5d9a-b90c-4e17-90e0-f44194e724bf,May Day / Labour Day,2022-05-01,Public Holiday,National,Karnataka,True,2022-05-01,2022-05-01,1,https://www.india.gov.in/calendar,verified,International Workers Day. Karnataka state holiday. Fixed date.,PASS
+42a9c450-57bb-464b-8262-165bf901173d,Eid ul-Fitr,2022-05-03,Festival,Islamic,Karnataka,True,2022-05-03,2022-05-03,1,https://www.drikpanchang.com,verified,Subject to moon sighting; date per drikpanchang.com / govt notification.,PASS
+27fb8897-422a-401c-b665-eadef2494e1c,Eid ul-Adha,2022-07-10,Festival,Islamic,Karnataka,True,2022-07-10,2022-07-10,1,https://www.drikpanchang.com,verified,Bakrid. Subject to moon sighting.,PASS
+a842e754-40f8-4f8d-8063-c92e2aa9b679,Muharram,2022-08-09,Festival,Islamic,Karnataka,True,2022-08-09,2022-08-09,1,https://www.drikpanchang.com,verified,Islamic New Year / Ashura. Subject to moon sighting.,PASS
+b3d5dd7b-f3c3-4dd3-ba83-51e9cbd1a283,Independence Day,2022-08-15,Public Holiday,National,Karnataka,True,2022-08-15,2022-08-15,1,https://www.india.gov.in/calendar,verified,National public holiday. Fixed date.,PASS
+3c9aa6ad-94d5-4a9b-8009-dd3dc1190c98,Ganesh Chaturthi,2022-08-31,Festival,Hindu,Karnataka,True,2022-08-31,2022-09-09,10,https://www.drikpanchang.com,verified,Start of 10-day festival. Karnataka state holiday.,PASS
+3a02bc94-16e7-4a51-a4ab-61375ae9d14e,Navratri / Durga Puja (Start),2022-09-26,Festival,Hindu,Karnataka,False,2022-09-26,2022-10-04,9,https://www.drikpanchang.com,verified,Navratri start date; 9 days leading to Dasara. Not a full public holiday in Karnataka.,PASS
+e09b47a3-7073-4bd5-ada4-dec275d7f4e7,Dasara / Dussehra,2022-10-05,Festival,Hindu,Karnataka,True,2022-10-05,2022-10-05,1,https://www.drikpanchang.com,verified,Vijayadashami — Karnataka's state festival. Mysuru Dasara celebrations peak on this day.,PASS
+d21c5e65-fcb3-499d-888b-87332bbaeb93,Diwali,2022-10-24,Festival,Hindu,Karnataka,True,2022-10-23,2022-10-25,3,https://www.drikpanchang.com,verified,Main Diwali day (Lakshmi Puja). Dates from drikpanchang.com cross-checked with India.gov.in.,PASS
+46517e73-1e3a-4b08-a22a-e8d9935d7a6f,Karnataka Rajyotsava,2022-11-01,Public Holiday,State,Karnataka,True,2022-11-01,2022-11-01,1,https://www.india.gov.in/calendar,verified,Karnataka Formation Day / Kannada Rajyotsava. Karnataka state holiday. Fixed date.,PASS
+974faabf-9775-4403-829a-70940129b682,Christmas,2022-12-25,Festival,Christian,Karnataka,True,2022-12-25,2022-12-25,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+5a9ee6f5-b1c6-4246-a45c-c3912d35c938,Makar Sankranti,2023-01-14,Festival,Hindu,Karnataka,True,2023-01-14,2023-01-14,1,https://www.drikpanchang.com,verified,Solar transit festival.,PASS
+2f038144-d281-4286-b240-ae5e2c2b2444,Republic Day,2023-01-26,Public Holiday,National,Karnataka,True,2023-01-26,2023-01-26,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+2fa6466a-2dfe-446b-85bd-a3021ed3985d,Holi,2023-03-08,Festival,Hindu,Karnataka,False,2023-03-08,2023-03-08,1,https://www.drikpanchang.com,verified,Main Holi day.,PASS
+f28805f1-1fb5-40d0-bae6-6b06b8d1475d,Ugadi,2023-03-22,Festival,Hindu,Karnataka,True,2023-03-22,2023-03-22,1,https://www.drikpanchang.com,verified,Karnataka / Telugu New Year.,PASS
+f5f4b69a-4898-410d-9f55-d92f07809943,Ram Navami,2023-03-30,Festival,Hindu,Karnataka,True,2023-03-30,2023-03-30,1,https://www.drikpanchang.com,verified,Karnataka state holiday.,PASS
+42593f70-42bf-4b57-878a-f9bb2e3267fe,Good Friday,2023-04-07,Festival,Christian,Karnataka,True,2023-04-07,2023-04-07,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+949be5e3-74fc-44c8-afe8-2309b7ed58f0,Eid ul-Fitr,2023-04-21,Festival,Islamic,Karnataka,True,2023-04-21,2023-04-21,1,https://www.drikpanchang.com,verified,Subject to moon sighting.,PASS
+ff6f1081-80d1-4d0a-9f7e-8939cb25c5b2,May Day / Labour Day,2023-05-01,Public Holiday,National,Karnataka,True,2023-05-01,2023-05-01,1,https://www.india.gov.in/calendar,verified,May Day.,PASS
+d2efd17f-ba2c-48d4-b18e-41399a4cc211,Eid ul-Adha,2023-06-29,Festival,Islamic,Karnataka,True,2023-06-29,2023-06-29,1,https://www.drikpanchang.com,verified,Bakrid.,PASS
+f295279b-f6b0-43d8-b949-ba4323f2b4e0,Muharram,2023-07-29,Festival,Islamic,Karnataka,True,2023-07-29,2023-07-29,1,https://www.drikpanchang.com,verified,Muharram.,PASS
+315a0b0e-9deb-484a-8181-96455233156d,Independence Day,2023-08-15,Public Holiday,National,Karnataka,True,2023-08-15,2023-08-15,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+1481d7eb-be35-443f-b24d-c5d80c6be87f,Ganesh Chaturthi,2023-09-19,Festival,Hindu,Karnataka,True,2023-09-19,2023-09-28,10,https://www.drikpanchang.com,verified,Start of 10-day festival. Karnataka state holiday.,PASS
+64cb15c9-956c-44f7-9855-1510e27e35f1,Navratri / Durga Puja (Start),2023-10-15,Festival,Hindu,Karnataka,False,2023-10-15,2023-10-23,9,https://www.drikpanchang.com,verified,Navratri start date; 9 days leading to Dasara.,PASS
+e2b32f48-b46a-4835-8375-eb4f583479cd,Dasara / Dussehra,2023-10-24,Festival,Hindu,Karnataka,True,2023-10-24,2023-10-24,1,https://www.drikpanchang.com,verified,Vijayadashami.,PASS
+803d220f-ca1a-492d-a2a3-b07761a17905,Karnataka Rajyotsava,2023-11-01,Public Holiday,State,Karnataka,True,2023-11-01,2023-11-01,1,https://www.india.gov.in/calendar,verified,Karnataka Formation Day.,PASS
+dc7d0f23-6a25-483e-88c7-5b6d7e952784,Diwali,2023-11-12,Festival,Hindu,Karnataka,True,2023-11-11,2023-11-13,3,https://www.drikpanchang.com,verified,Main Diwali day (Lakshmi Puja).,PASS
+1c3a3b91-a364-487c-bb76-881e0e115e50,Christmas,2023-12-25,Festival,Christian,Karnataka,True,2023-12-25,2023-12-25,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+fa8b5301-4be7-4377-93d3-9bf297e031cd,Makar Sankranti,2024-01-15,Festival,Hindu,Karnataka,True,2024-01-15,2024-01-15,1,https://www.drikpanchang.com,verified,Solar transit — falls on 15 Jan in 2024 due to precise solar entry time after midnight.,PASS
+d4f687d4-f7dc-49a3-ba1a-6e781da60874,Republic Day,2024-01-26,Public Holiday,National,Karnataka,True,2024-01-26,2024-01-26,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+ed26ad3e-3cd6-493c-8f9e-440d9e765f8f,Holi,2024-03-25,Festival,Hindu,Karnataka,False,2024-03-25,2024-03-25,1,https://www.drikpanchang.com,verified,Main Holi day.,PASS
+5ec48913-d56c-495d-9c36-33d16e5b249f,Good Friday,2024-03-29,Festival,Christian,Karnataka,True,2024-03-29,2024-03-29,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+09fa93d1-2d11-41bc-867c-a240de551365,Ugadi,2024-04-09,Festival,Hindu,Karnataka,True,2024-04-09,2024-04-09,1,https://www.drikpanchang.com,verified,Karnataka / Telugu New Year.,PASS
+8dfd1ddc-2e85-4193-a640-e46c8b1584b9,Eid ul-Fitr,2024-04-10,Festival,Islamic,Karnataka,True,2024-04-10,2024-04-10,1,https://www.drikpanchang.com,verified,Subject to moon sighting.,PASS
+732d2ddd-806a-4ce6-a888-53ecc9bf8852,Ram Navami,2024-04-17,Festival,Hindu,Karnataka,True,2024-04-17,2024-04-17,1,https://www.drikpanchang.com,verified,Karnataka state holiday.,PASS
+5bd9341b-68f9-40fc-9d59-c106c7b840dd,May Day / Labour Day,2024-05-01,Public Holiday,National,Karnataka,True,2024-05-01,2024-05-01,1,https://www.india.gov.in/calendar,verified,May Day.,PASS
+5b8ad3f1-95b9-44bc-8af4-8a7a9d660e7d,Eid ul-Adha,2024-06-17,Festival,Islamic,Karnataka,True,2024-06-17,2024-06-17,1,https://www.drikpanchang.com,verified,Bakrid.,PASS
+fbfaa5ad-6873-4ace-bd51-83bd1afe0851,Muharram,2024-07-17,Festival,Islamic,Karnataka,True,2024-07-17,2024-07-17,1,https://www.drikpanchang.com,verified,Muharram.,PASS
+250062fd-2a60-4678-b2fb-455d2d424a82,Independence Day,2024-08-15,Public Holiday,National,Karnataka,True,2024-08-15,2024-08-15,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS
+4b109213-43ab-45b8-82d6-edb9dc5ebb48,Ganesh Chaturthi,2024-09-07,Festival,Hindu,Karnataka,True,2024-09-07,2024-09-16,10,https://www.drikpanchang.com,verified,Start of 10-day festival. Karnataka state holiday.,PASS
+c714b2fe-0f27-49cf-8b39-82e5d1c88717,Navratri / Durga Puja (Start),2024-10-03,Festival,Hindu,Karnataka,False,2024-10-03,2024-10-11,9,https://www.drikpanchang.com,verified,Navratri start date; 9 days leading to Dasara.,PASS
+c70799db-dbff-47aa-bd52-909aa26a2d18,Dasara / Dussehra,2024-10-12,Festival,Hindu,Karnataka,True,2024-10-12,2024-10-12,1,https://www.drikpanchang.com,verified,Vijayadashami.,PASS
+6e446d15-afb9-41a6-8ad8-b696d9f8c35b,Diwali,2024-11-01,Festival,Hindu,Karnataka,True,2024-10-31,2024-11-02,3,https://www.drikpanchang.com,verified,Main Diwali day (Lakshmi Puja).,PASS
+082da722-0286-48df-a0ec-4d63587e5f75,Karnataka Rajyotsava,2024-11-01,Public Holiday,State,Karnataka,True,2024-11-01,2024-11-01,1,https://www.india.gov.in/calendar,verified,Karnataka Formation Day. NOTE: coincides with Diwali in 2024.,PASS
+3f2d7266-3668-47ca-9546-8153ca95a07e,Christmas,2024-12-25,Festival,Christian,Karnataka,True,2024-12-25,2024-12-25,1,https://www.india.gov.in/calendar,verified,National public holiday.,PASS

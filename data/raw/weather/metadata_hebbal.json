@@ -1,0 +1,31 @@
+{
+  "source": "Open-Meteo Historical Archive API",
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "coordinates": {
+    "latitude": 13.035,
+    "longitude": 77.597,
+    "note": "North Bengaluru / Hebbal area (representative point)"
+  },
+  "variables": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "precipitation",
+    "rain",
+    "wind_speed_10m",
+    "weather_code"
+  ],
+  "date_range": {
+    "start": "2022-01-01",
+    "end": "2024-12-31"
+  },
+  "timezone": "Asia/Kolkata",
+  "collection_timestamp": "2026-11-21T05:43:20.662637+00:00",
+  "record_count": 26304,
+  "file_size_bytes": 2152408,
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Weather data by Open-Meteo.com"
+  },
+  "disclaimer": "Coordinates are representative geographic points chosen for spatial coverage of Bengaluru. They are NOT official WMO or IMD weather stations. Data should be treated as approximate grid-model estimates."
+}

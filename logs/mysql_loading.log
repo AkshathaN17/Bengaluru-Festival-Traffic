@@ -1,0 +1,6 @@
+2026-11-21 11:11:39,101 [WARNING] MySQL is not accessible: Missing MySQL connection parameters (MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD).
+2026-11-21 11:11:39,101 [INFO] Saved MySQL setup guide to: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\mysql_setup_guide.md
+2026-11-21 11:11:39,102 [INFO] All processed CSV data files and SQL schema scripts are ready in data/processed/ and sql/.
+2026-11-21 11:20:38,710 [WARNING] MySQL is not accessible: Missing MySQL connection parameters (MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD).
+2026-11-21 11:20:38,719 [INFO] Saved MySQL setup guide to: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\mysql_setup_guide.md
+2026-11-21 11:20:38,719 [INFO] All processed CSV data files and SQL schema scripts are ready in data/processed/ and sql/.

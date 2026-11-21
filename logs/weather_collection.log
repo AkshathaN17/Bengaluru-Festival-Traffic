@@ -1,0 +1,81 @@
+2026-11-21 11:12:12,245  INFO      weather_collector  Starting collection: locations=['central']  years=2022–2022
+2026-11-21 11:12:12,245  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=central  year=2022
+2026-11-21 11:12:12,268  WARNING   weather_collector  Retrying after error on attempt 1: waiting 1.0s
+2026-11-21 11:12:13,269  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=central  year=2022
+2026-11-21 11:12:13,276  WARNING   weather_collector  Retrying after error on attempt 2: waiting 1.0s
+2026-11-21 11:12:14,277  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=central  year=2022
+2026-11-21 11:12:14,347  ERROR     weather_collector  Failed to fetch location=central year=2022 after retries: HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Max retries exceeded with url: /v1/archive?latitude=12.9716&longitude=77.5946&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Cwind_speed_10m%2Cweather_code&timezone=Asia%2FKolkata&start_date=2022-01-01&end_date=2022-12-31 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001A1D7EBECF0>: Failed to resolve 'archive-api.open-meteo.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-21 11:12:14,347  ERROR     weather_collector  No data collected for location=central
+2026-11-21 11:13:03,852  INFO      weather_collector  Starting collection: locations=['central', 'hebbal', 'whitefield', 'silk_board', 'yeshwanthpur', 'kengeri']  years=2022–2024
+2026-11-21 11:13:03,852  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=central  year=2022
+2026-11-21 11:13:08,732  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\central_2022.json
+2026-11-21 11:13:08,753  INFO      weather_collector  location=central year=2022: row count OK (8760)
+2026-11-21 11:13:08,753  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=central  year=2023
+2026-11-21 11:13:11,900  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\central_2023.json
+2026-11-21 11:13:11,919  INFO      weather_collector  location=central year=2023: row count OK (8760)
+2026-11-21 11:13:11,919  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=central  year=2024
+2026-11-21 11:13:13,808  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\central_2024.json
+2026-11-21 11:13:13,832  INFO      weather_collector  location=central year=2024: row count OK (8784)
+2026-11-21 11:13:13,844  INFO      weather_collector  location=central: no duplicate timestamps (OK)
+2026-11-21 11:13:14,042  INFO      weather_collector  Saved flat CSV → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\weather_flat_central.csv  (26304 rows)
+2026-11-21 11:13:14,049  INFO      weather_collector  Saved metadata → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\metadata_central.json
+2026-11-21 11:13:14,148  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=hebbal  year=2022
+2026-11-21 11:13:16,950  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\hebbal_2022.json
+2026-11-21 11:13:16,980  INFO      weather_collector  location=hebbal year=2022: row count OK (8760)
+2026-11-21 11:13:16,982  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=hebbal  year=2023
+2026-11-21 11:13:18,857  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\hebbal_2023.json
+2026-11-21 11:13:18,876  INFO      weather_collector  location=hebbal year=2023: row count OK (8760)
+2026-11-21 11:13:18,876  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=hebbal  year=2024
+2026-11-21 11:13:20,395  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\hebbal_2024.json
+2026-11-21 11:13:20,419  INFO      weather_collector  location=hebbal year=2024: row count OK (8784)
+2026-11-21 11:13:20,428  INFO      weather_collector  location=hebbal: no duplicate timestamps (OK)
+2026-11-21 11:13:20,662  INFO      weather_collector  Saved flat CSV → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\weather_flat_hebbal.csv  (26304 rows)
+2026-11-21 11:13:20,664  INFO      weather_collector  Saved metadata → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\metadata_hebbal.json
+2026-11-21 11:13:20,668  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=whitefield  year=2022
+2026-11-21 11:13:22,128  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\whitefield_2022.json
+2026-11-21 11:13:22,141  INFO      weather_collector  location=whitefield year=2022: row count OK (8760)
+2026-11-21 11:13:22,141  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=whitefield  year=2023
+2026-11-21 11:13:23,512  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\whitefield_2023.json
+2026-11-21 11:13:23,532  INFO      weather_collector  location=whitefield year=2023: row count OK (8760)
+2026-11-21 11:13:23,533  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=whitefield  year=2024
+2026-11-21 11:13:24,851  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\whitefield_2024.json
+2026-11-21 11:13:24,869  INFO      weather_collector  location=whitefield year=2024: row count OK (8784)
+2026-11-21 11:13:24,877  INFO      weather_collector  location=whitefield: no duplicate timestamps (OK)
+2026-11-21 11:13:25,199  INFO      weather_collector  Saved flat CSV → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\weather_flat_whitefield.csv  (26304 rows)
+2026-11-21 11:13:25,205  INFO      weather_collector  Saved metadata → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\metadata_whitefield.json
+2026-11-21 11:13:25,209  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=silk_board  year=2022
+2026-11-21 11:13:26,876  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\silk_board_2022.json
+2026-11-21 11:13:26,891  INFO      weather_collector  location=silk_board year=2022: row count OK (8760)
+2026-11-21 11:13:26,891  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=silk_board  year=2023
+2026-11-21 11:13:29,800  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\silk_board_2023.json
+2026-11-21 11:13:29,822  INFO      weather_collector  location=silk_board year=2023: row count OK (8760)
+2026-11-21 11:13:29,822  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=silk_board  year=2024
+2026-11-21 11:13:31,414  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\silk_board_2024.json
+2026-11-21 11:13:31,432  INFO      weather_collector  location=silk_board year=2024: row count OK (8784)
+2026-11-21 11:13:31,441  INFO      weather_collector  location=silk_board: no duplicate timestamps (OK)
+2026-11-21 11:13:31,733  INFO      weather_collector  Saved flat CSV → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\weather_flat_silk_board.csv  (26304 rows)
+2026-11-21 11:13:31,740  INFO      weather_collector  Saved metadata → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\metadata_silk_board.json
+2026-11-21 11:13:31,742  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=yeshwanthpur  year=2022
+2026-11-21 11:13:34,933  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\yeshwanthpur_2022.json
+2026-11-21 11:13:34,950  INFO      weather_collector  location=yeshwanthpur year=2022: row count OK (8760)
+2026-11-21 11:13:34,955  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=yeshwanthpur  year=2023
+2026-11-21 11:13:37,293  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\yeshwanthpur_2023.json
+2026-11-21 11:13:37,309  INFO      weather_collector  location=yeshwanthpur year=2023: row count OK (8760)
+2026-11-21 11:13:37,309  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=yeshwanthpur  year=2024
+2026-11-21 11:13:40,133  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\yeshwanthpur_2024.json
+2026-11-21 11:13:40,150  INFO      weather_collector  location=yeshwanthpur year=2024: row count OK (8784)
+2026-11-21 11:13:40,168  INFO      weather_collector  location=yeshwanthpur: no duplicate timestamps (OK)
+2026-11-21 11:13:40,445  INFO      weather_collector  Saved flat CSV → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\weather_flat_yeshwanthpur.csv  (26304 rows)
+2026-11-21 11:13:40,446  INFO      weather_collector  Saved metadata → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\metadata_yeshwanthpur.json
+2026-11-21 11:13:40,450  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=kengeri  year=2022
+2026-11-21 11:13:43,133  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\kengeri_2022.json
+2026-11-21 11:13:43,161  INFO      weather_collector  location=kengeri year=2022: row count OK (8760)
+2026-11-21 11:13:43,161  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=kengeri  year=2023
+2026-11-21 11:13:45,663  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\kengeri_2023.json
+2026-11-21 11:13:45,682  INFO      weather_collector  location=kengeri year=2023: row count OK (8760)
+2026-11-21 11:13:45,684  INFO      weather_collector  GET https://archive-api.open-meteo.com/v1/archive  location=kengeri  year=2024
+2026-11-21 11:13:48,359  INFO      weather_collector  Saved raw JSON → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\kengeri_2024.json
+2026-11-21 11:13:48,383  INFO      weather_collector  location=kengeri year=2024: row count OK (8784)
+2026-11-21 11:13:48,393  INFO      weather_collector  location=kengeri: no duplicate timestamps (OK)
+2026-11-21 11:13:48,683  INFO      weather_collector  Saved flat CSV → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\staging\weather_flat_kengeri.csv  (26304 rows)
+2026-11-21 11:13:48,692  INFO      weather_collector  Saved metadata → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\raw\weather\metadata_kengeri.json
