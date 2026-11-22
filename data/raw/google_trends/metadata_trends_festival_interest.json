@@ -1,0 +1,23 @@
+{
+  "source_file": "trends_festival_interest.csv",
+  "source_path": "C:\\Users\\shail\\Desktop\\Traffic_D&S\\Bengaluru-Festival-Traffic\\data\\raw\\google_trends\\trends_festival_interest.csv",
+  "file_sha256": "17489774151df26baa7e8e980053d2b59c6b0ef831b31e03ecfb1df02332d61c",
+  "processed_at": "2026-11-22T07:53:42.821615+00:00",
+  "demand_category": "Festival Interest",
+  "geo": "IN",
+  "frequency": "weekly",
+  "keywords": [
+    "Diwali: (India)",
+    "Ganesh Chaturthi: (India)",
+    "Dasara: (India)",
+    "Ugadi: (India)"
+  ],
+  "date_min": "2021-12-26",
+  "date_max": "2024-12-29",
+  "row_count": 632,
+  "had_lt1_values": true,
+  "lt1_treatment": "'<1' replaced with 0.5 (midpoint of [0,1)); flag had_lt1_values=true",
+  "normalisation_note": "Google Trends scores are relative within THIS FILE only. Values from different downloads/files are NOT directly comparable unless they were downloaded in a single request with all keywords together.",
+  "header_row_index": 2,
+  "warnings": []
+}

@@ -4,3 +4,139 @@
 2026-11-21 11:11:59,201 [WARNING] google_trends — No .csv files found in data/raw/google_trends/
 2026-11-21 11:11:59,202 [INFO] google_trends — Missing-files report written to E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\google_trends_missing.md
 2026-11-21 11:11:59,203 [INFO] google_trends — Exiting with partial-failure status (exit code 2)
+2026-11-22 12:58:43,092 [INFO] google_trends — ============================================================
+2026-11-22 12:58:43,093 [INFO] google_trends — Google Trends Processing — start
+2026-11-22 12:58:43,093 [INFO] google_trends — Scanning: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\google_trends
+2026-11-22 12:58:43,094 [INFO] google_trends — Found 4 CSV file(s): ['trends_festival_interest.csv', 'trends_food_gifting.csv', 'trends_shopping.csv', 'trends_travel.csv']
+2026-11-22 12:58:43,094 [INFO] google_trends — Parsing: trends_festival_interest.csv
+2026-11-22 12:58:43,097 [INFO] google_trends —   Header at line 2, geo=IN, category=Festival Interest
+2026-11-22 12:58:43,120 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 12:58:43,120 [INFO] google_trends —   Keywords: ['Diwali: (India)', 'Ganesh Chaturthi: (India)', 'Dasara: (India)', 'Ugadi: (India)']
+2026-11-22 12:58:43,126 [INFO] google_trends —   '<1' values detected in keyword 'Ganesh Chaturthi: (India)' — converted to 0.5
+2026-11-22 12:58:43,128 [INFO] google_trends —   '<1' values detected in keyword 'Dasara: (India)' — converted to 0.5
+2026-11-22 12:58:43,129 [INFO] google_trends —   '<1' values detected in keyword 'Ugadi: (India)' — converted to 0.5
+2026-11-22 12:58:43,137 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 12:58:43,143 [INFO] google_trends —   Metadata saved: metadata_trends_festival_interest.json
+2026-11-22 12:58:43,144 [INFO] google_trends — Parsing: trends_food_gifting.csv
+2026-11-22 12:58:43,144 [INFO] google_trends —   Header at line 2, geo=IN, category=Food Gifting
+2026-11-22 12:58:43,149 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 12:58:43,150 [INFO] google_trends —   Keywords: ['food delivery: (India)', 'gift: (India)', 'sweets: (India)', 'restaurant: (India)']
+2026-11-22 12:58:43,159 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 12:58:43,161 [INFO] google_trends —   Metadata saved: metadata_trends_food_gifting.json
+2026-11-22 12:58:43,163 [INFO] google_trends — Parsing: trends_shopping.csv
+2026-11-22 12:58:43,163 [INFO] google_trends —   Header at line 2, geo=IN, category=Shopping
+2026-11-22 12:58:43,167 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 12:58:43,167 [INFO] google_trends —   Keywords: ['online shopping: (India)', 'offline shopping: (India)', 'mall: (India)', 'ecommerce: (India)']
+2026-11-22 12:58:43,170 [INFO] google_trends —   '<1' values detected in keyword 'offline shopping: (India)' — converted to 0.5
+2026-11-22 12:58:43,177 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 12:58:43,179 [INFO] google_trends —   Metadata saved: metadata_trends_shopping.json
+2026-11-22 12:58:43,180 [INFO] google_trends — Parsing: trends_travel.csv
+2026-11-22 12:58:43,180 [INFO] google_trends —   Header at line 2, geo=IN, category=Travel
+2026-11-22 12:58:43,186 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 12:58:43,186 [INFO] google_trends —   Keywords: ['flight booking: (India)', 'train ticket: (India)', 'hotel booking: (India)', 'travel: (India)']
+2026-11-22 12:58:43,197 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 12:58:43,200 [INFO] google_trends —   Metadata saved: metadata_trends_travel.json
+2026-11-22 12:58:43,201 [WARNING] google_trends — NORMALISATION WARNING: Data from multiple Google Trends files CANNOT be combined into a single demand index. Each file has its own 0–100 scale. Use demand_category and source_file to keep them separate in downstream analysis.
+2026-11-22 12:58:43,220 [INFO] google_trends — Saved standardised data: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\staging\google_trends_standardized.csv  (2,528 rows)
+2026-11-22 13:02:22,563 [INFO] google_trends — ============================================================
+2026-11-22 13:02:22,563 [INFO] google_trends — Google Trends Processing — start
+2026-11-22 13:02:22,563 [INFO] google_trends — Scanning: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\google_trends
+2026-11-22 13:02:22,564 [INFO] google_trends — Found 4 CSV file(s): ['trends_festival_interest.csv', 'trends_food_gifting.csv', 'trends_shopping.csv', 'trends_travel.csv']
+2026-11-22 13:02:22,564 [INFO] google_trends — Parsing: trends_festival_interest.csv
+2026-11-22 13:02:22,565 [INFO] google_trends —   Header at line 2, geo=IN, category=Festival Interest
+2026-11-22 13:02:22,590 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:02:22,592 [INFO] google_trends —   Keywords: ['Diwali: (India)', 'Ganesh Chaturthi: (India)', 'Dasara: (India)', 'Ugadi: (India)']
+2026-11-22 13:02:22,598 [INFO] google_trends —   '<1' values detected in keyword 'Ganesh Chaturthi: (India)' — converted to 0.5
+2026-11-22 13:02:22,600 [INFO] google_trends —   '<1' values detected in keyword 'Dasara: (India)' — converted to 0.5
+2026-11-22 13:02:22,603 [INFO] google_trends —   '<1' values detected in keyword 'Ugadi: (India)' — converted to 0.5
+2026-11-22 13:02:22,607 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:02:22,611 [INFO] google_trends —   Metadata saved: metadata_trends_festival_interest.json
+2026-11-22 13:02:22,612 [INFO] google_trends — Parsing: trends_food_gifting.csv
+2026-11-22 13:02:22,612 [INFO] google_trends —   Header at line 2, geo=IN, category=Food Gifting
+2026-11-22 13:02:22,618 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:02:22,618 [INFO] google_trends —   Keywords: ['food delivery: (India)', 'gift: (India)', 'sweets: (India)', 'restaurant: (India)']
+2026-11-22 13:02:22,628 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:02:22,632 [INFO] google_trends —   Metadata saved: metadata_trends_food_gifting.json
+2026-11-22 13:02:22,633 [INFO] google_trends — Parsing: trends_shopping.csv
+2026-11-22 13:02:22,633 [INFO] google_trends —   Header at line 2, geo=IN, category=Shopping
+2026-11-22 13:02:22,638 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:02:22,638 [INFO] google_trends —   Keywords: ['online shopping: (India)', 'offline shopping: (India)', 'mall: (India)', 'ecommerce: (India)']
+2026-11-22 13:02:22,642 [INFO] google_trends —   '<1' values detected in keyword 'offline shopping: (India)' — converted to 0.5
+2026-11-22 13:02:22,648 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:02:22,652 [INFO] google_trends —   Metadata saved: metadata_trends_shopping.json
+2026-11-22 13:02:22,652 [INFO] google_trends — Parsing: trends_travel.csv
+2026-11-22 13:02:22,653 [INFO] google_trends —   Header at line 2, geo=IN, category=Travel
+2026-11-22 13:02:22,657 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:02:22,657 [INFO] google_trends —   Keywords: ['flight booking: (India)', 'train ticket: (India)', 'hotel booking: (India)', 'travel: (India)']
+2026-11-22 13:02:22,668 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:02:22,671 [INFO] google_trends —   Metadata saved: metadata_trends_travel.json
+2026-11-22 13:02:22,671 [WARNING] google_trends — NORMALISATION WARNING: Data from multiple Google Trends files CANNOT be combined into a single demand index. Each file has its own 0–100 scale. Use demand_category and source_file to keep them separate in downstream analysis.
+2026-11-22 13:02:22,695 [INFO] google_trends — Saved standardised data: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\staging\google_trends_standardized.csv  (2,528 rows)
+2026-11-22 13:05:59,261 [INFO] google_trends — ============================================================
+2026-11-22 13:05:59,262 [INFO] google_trends — Google Trends Processing — start
+2026-11-22 13:05:59,262 [INFO] google_trends — Scanning: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\google_trends
+2026-11-22 13:05:59,262 [INFO] google_trends — Found 4 CSV file(s): ['trends_festival_interest.csv', 'trends_food_gifting.csv', 'trends_shopping.csv', 'trends_travel.csv']
+2026-11-22 13:05:59,262 [INFO] google_trends — Parsing: trends_festival_interest.csv
+2026-11-22 13:05:59,263 [INFO] google_trends —   Header at line 2, geo=IN, category=Festival Interest
+2026-11-22 13:05:59,275 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:05:59,275 [INFO] google_trends —   Keywords: ['Diwali: (India)', 'Ganesh Chaturthi: (India)', 'Dasara: (India)', 'Ugadi: (India)']
+2026-11-22 13:05:59,279 [INFO] google_trends —   '<1' values detected in keyword 'Ganesh Chaturthi: (India)' — converted to 0.5
+2026-11-22 13:05:59,281 [INFO] google_trends —   '<1' values detected in keyword 'Dasara: (India)' — converted to 0.5
+2026-11-22 13:05:59,283 [INFO] google_trends —   '<1' values detected in keyword 'Ugadi: (India)' — converted to 0.5
+2026-11-22 13:05:59,288 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:05:59,290 [INFO] google_trends —   Metadata saved: metadata_trends_festival_interest.json
+2026-11-22 13:05:59,291 [INFO] google_trends — Parsing: trends_food_gifting.csv
+2026-11-22 13:05:59,291 [INFO] google_trends —   Header at line 2, geo=IN, category=Food Gifting
+2026-11-22 13:05:59,296 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:05:59,296 [INFO] google_trends —   Keywords: ['food delivery: (India)', 'gift: (India)', 'sweets: (India)', 'restaurant: (India)']
+2026-11-22 13:05:59,307 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:05:59,309 [INFO] google_trends —   Metadata saved: metadata_trends_food_gifting.json
+2026-11-22 13:05:59,309 [INFO] google_trends — Parsing: trends_shopping.csv
+2026-11-22 13:05:59,310 [INFO] google_trends —   Header at line 2, geo=IN, category=Shopping
+2026-11-22 13:05:59,313 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:05:59,313 [INFO] google_trends —   Keywords: ['online shopping: (India)', 'offline shopping: (India)', 'mall: (India)', 'ecommerce: (India)']
+2026-11-22 13:05:59,317 [INFO] google_trends —   '<1' values detected in keyword 'offline shopping: (India)' — converted to 0.5
+2026-11-22 13:05:59,324 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:05:59,326 [INFO] google_trends —   Metadata saved: metadata_trends_shopping.json
+2026-11-22 13:05:59,326 [INFO] google_trends — Parsing: trends_travel.csv
+2026-11-22 13:05:59,328 [INFO] google_trends —   Header at line 2, geo=IN, category=Travel
+2026-11-22 13:05:59,331 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:05:59,331 [INFO] google_trends —   Keywords: ['flight booking: (India)', 'train ticket: (India)', 'hotel booking: (India)', 'travel: (India)']
+2026-11-22 13:05:59,340 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:05:59,342 [INFO] google_trends —   Metadata saved: metadata_trends_travel.json
+2026-11-22 13:05:59,342 [WARNING] google_trends — NORMALISATION WARNING: Data from multiple Google Trends files CANNOT be combined into a single demand index. Each file has its own 0–100 scale. Use demand_category and source_file to keep them separate in downstream analysis.
+2026-11-22 13:05:59,358 [INFO] google_trends — Saved standardised data: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\staging\google_trends_standardized.csv  (2,528 rows)
+2026-11-22 13:23:42,796 [INFO] google_trends — ============================================================
+2026-11-22 13:23:42,796 [INFO] google_trends — Google Trends Processing — start
+2026-11-22 13:23:42,796 [INFO] google_trends — Scanning: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\google_trends
+2026-11-22 13:23:42,796 [INFO] google_trends — Found 4 CSV file(s): ['trends_festival_interest.csv', 'trends_food_gifting.csv', 'trends_shopping.csv', 'trends_travel.csv']
+2026-11-22 13:23:42,796 [INFO] google_trends — Parsing: trends_festival_interest.csv
+2026-11-22 13:23:42,798 [INFO] google_trends —   Header at line 2, geo=IN, category=Festival Interest
+2026-11-22 13:23:42,805 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:23:42,805 [INFO] google_trends —   Keywords: ['Diwali: (India)', 'Ganesh Chaturthi: (India)', 'Dasara: (India)', 'Ugadi: (India)']
+2026-11-22 13:23:42,813 [INFO] google_trends —   '<1' values detected in keyword 'Ganesh Chaturthi: (India)' — converted to 0.5
+2026-11-22 13:23:42,815 [INFO] google_trends —   '<1' values detected in keyword 'Dasara: (India)' — converted to 0.5
+2026-11-22 13:23:42,818 [INFO] google_trends —   '<1' values detected in keyword 'Ugadi: (India)' — converted to 0.5
+2026-11-22 13:23:42,821 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:23:42,821 [INFO] google_trends —   Metadata saved: metadata_trends_festival_interest.json
+2026-11-22 13:23:42,821 [INFO] google_trends — Parsing: trends_food_gifting.csv
+2026-11-22 13:23:42,821 [INFO] google_trends —   Header at line 2, geo=IN, category=Food Gifting
+2026-11-22 13:23:42,831 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:23:42,831 [INFO] google_trends —   Keywords: ['food delivery: (India)', 'gift: (India)', 'sweets: (India)', 'restaurant: (India)']
+2026-11-22 13:23:42,841 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:23:42,841 [INFO] google_trends —   Metadata saved: metadata_trends_food_gifting.json
+2026-11-22 13:23:42,841 [INFO] google_trends — Parsing: trends_shopping.csv
+2026-11-22 13:23:42,841 [INFO] google_trends —   Header at line 2, geo=IN, category=Shopping
+2026-11-22 13:23:42,849 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:23:42,849 [INFO] google_trends —   Keywords: ['online shopping: (India)', 'offline shopping: (India)', 'mall: (India)', 'ecommerce: (India)']
+2026-11-22 13:23:42,851 [INFO] google_trends —   '<1' values detected in keyword 'offline shopping: (India)' — converted to 0.5
+2026-11-22 13:23:42,860 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:23:42,861 [INFO] google_trends —   Metadata saved: metadata_trends_shopping.json
+2026-11-22 13:23:42,861 [INFO] google_trends — Parsing: trends_travel.csv
+2026-11-22 13:23:42,861 [INFO] google_trends —   Header at line 2, geo=IN, category=Travel
+2026-11-22 13:23:42,861 [INFO] google_trends —   Detected frequency: weekly
+2026-11-22 13:23:42,861 [INFO] google_trends —   Keywords: ['flight booking: (India)', 'train ticket: (India)', 'hotel booking: (India)', 'travel: (India)']
+2026-11-22 13:23:42,871 [INFO] google_trends —   Date range: 2021-12-26 → 2024-12-29, rows=632
+2026-11-22 13:23:42,871 [INFO] google_trends —   Metadata saved: metadata_trends_travel.json
+2026-11-22 13:23:42,880 [WARNING] google_trends — NORMALISATION WARNING: Data from multiple Google Trends files CANNOT be combined into a single demand index. Each file has its own 0–100 scale. Use demand_category and source_file to keep them separate in downstream analysis.
+2026-11-22 13:23:42,891 [INFO] google_trends — Saved standardised data: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\staging\google_trends_standardized.csv  (2,528 rows)

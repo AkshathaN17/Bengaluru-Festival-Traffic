@@ -173,6 +173,17 @@ def check_mysql(logger: logging.Logger) -> bool:
         import sqlalchemy  # noqa: F401 — already checked above
         from sqlalchemy import create_engine, text
 
+        # Connect to MySQL server first to ensure database exists
+        base_url = (
+            f"mysql+pymysql://{user}:{password}@{host}:{port}/"
+            "?connect_timeout=5"
+        )
+        base_engine = create_engine(base_url)
+        with base_engine.connect() as conn:
+            conn.execute(text(f"CREATE DATABASE IF NOT EXISTS `{database}` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"))
+            conn.commit()
+        base_engine.dispose()
+
         url = (
             f"mysql+pymysql://{user}:{password}@{host}:{port}/{database}"
             "?connect_timeout=5"
@@ -258,11 +269,17 @@ def check_google_trends(logger: logging.Logger) -> bool:
     return all_present
 
 
+if hasattr(sys.stdout, "reconfigure"):
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
 # ---------------------------------------------------------------------------
 # Summary printer
 # ---------------------------------------------------------------------------
 
-def _separator(char: str = "─", width: int = 60) -> str:
+def _separator(char: str = "-", width: int = 60) -> str:
     return char * width
 
 
@@ -273,36 +290,37 @@ def print_summary(results: dict[str, tuple[bool, bool]]) -> None:
     results: {label: (passed, is_critical)}
     """
     print()
-    print(_separator("═"))
+    print(_separator("="))
     print("  ENVIRONMENT CHECK SUMMARY")
-    print(_separator("═"))
+    print(_separator("="))
 
     any_critical_fail = False
     any_warning = False
 
     for label, (passed, critical) in results.items():
         if passed:
-            status = "PASS ✓"
+            status = "PASS [OK]"
         elif critical:
-            status = "FAIL ✗  [CRITICAL]"
+            status = "FAIL [CRITICAL]"
             any_critical_fail = True
         else:
-            status = "WARN ⚠  [non-critical]"
+            status = "WARN [non-critical]"
             any_warning = True
 
         print(f"  {status:<22}  {label}")
 
-    print(_separator("─"))
+    print(_separator("-"))
 
     if any_critical_fail:
-        print("  OVERALL: ✗  FAILED — fix the CRITICAL issues above and re-run.")
+        print("  OVERALL: [X] FAILED - fix the CRITICAL issues above and re-run.")
     elif any_warning:
-        print("  OVERALL: ⚠  PASSED WITH WARNINGS — review warnings above.")
+        print("  OVERALL: [!] PASSED WITH WARNINGS - review warnings above.")
     else:
-        print("  OVERALL: ✓  ALL CHECKS PASSED")
+        print("  OVERALL: [OK] ALL CHECKS PASSED")
 
-    print(_separator("═"))
+    print(_separator("="))
     print()
+
 
 
 # ---------------------------------------------------------------------------

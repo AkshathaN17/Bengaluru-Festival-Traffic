@@ -24,3 +24,68 @@
 2026-11-21 11:20:36,329 [INFO] 07_validate_data – Collection log → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\collection_log.csv
 2026-11-21 11:20:36,329 [INFO] 07_validate_data – Quality report → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\data_quality_report.md
 2026-11-21 11:20:36,342 [INFO] 07_validate_data – Source register → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\source_register.csv
+2026-11-22 12:58:55,397 [INFO] 07_validate_data – ============================================================
+2026-11-22 12:58:55,400 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-22 12:58:55,400 [INFO] 07_validate_data – ============================================================
+2026-11-22 12:58:55,613 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-22 12:58:55,621 [INFO] 07_validate_data – Loaded google_trends_cleaned: 2528 rows, 10 cols
+2026-11-22 12:58:55,629 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-22 12:58:55,631 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-22 12:58:55,638 [INFO] 07_validate_data – Row counts → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\table_row_counts.csv
+2026-11-22 12:58:55,665 [INFO] 07_validate_data – Missingness report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\missingness_report.csv
+2026-11-22 12:58:55,995 [INFO] 07_validate_data – Rejected records → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\rejected_records.csv (0 rows)
+2026-11-22 12:58:56,000 [INFO] 07_validate_data – Collection log → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\collection_log.csv
+2026-11-22 12:58:56,003 [INFO] 07_validate_data – Quality report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\data_quality_report.md
+2026-11-22 12:58:56,008 [INFO] 07_validate_data – Source register → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\source_register.csv
+2026-11-22 13:02:32,544 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:02:32,544 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-22 13:02:32,544 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:02:32,826 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-22 13:02:32,831 [INFO] 07_validate_data – Loaded google_trends_cleaned: 2528 rows, 10 cols
+2026-11-22 13:02:32,841 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-22 13:02:32,843 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-22 13:02:32,849 [INFO] 07_validate_data – Row counts → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\table_row_counts.csv
+2026-11-22 13:02:32,878 [INFO] 07_validate_data – Missingness report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\missingness_report.csv
+2026-11-22 13:02:33,214 [INFO] 07_validate_data – Rejected records → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\rejected_records.csv (0 rows)
+2026-11-22 13:02:33,217 [INFO] 07_validate_data – Collection log → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\collection_log.csv
+2026-11-22 13:02:33,220 [INFO] 07_validate_data – Quality report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\data_quality_report.md
+2026-11-22 13:02:33,224 [INFO] 07_validate_data – Source register → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\source_register.csv
+2026-11-22 13:06:07,236 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:06:07,236 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-22 13:06:07,236 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:06:07,440 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-22 13:06:07,445 [INFO] 07_validate_data – Loaded google_trends_cleaned: 2528 rows, 10 cols
+2026-11-22 13:06:07,451 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-22 13:06:07,453 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 13 cols
+2026-11-22 13:06:07,456 [INFO] 07_validate_data – Row counts → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\table_row_counts.csv
+2026-11-22 13:06:07,482 [INFO] 07_validate_data – Missingness report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\missingness_report.csv
+2026-11-22 13:06:07,758 [INFO] 07_validate_data – Rejected records → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\rejected_records.csv (0 rows)
+2026-11-22 13:06:07,761 [INFO] 07_validate_data – Collection log → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\collection_log.csv
+2026-11-22 13:06:07,764 [INFO] 07_validate_data – Quality report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\data_quality_report.md
+2026-11-22 13:06:07,769 [INFO] 07_validate_data – Source register → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\source_register.csv
+2026-11-22 13:11:29,080 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:11:29,080 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-22 13:11:29,082 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:11:29,309 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-22 13:11:29,314 [INFO] 07_validate_data – Loaded google_trends_cleaned: 2528 rows, 10 cols
+2026-11-22 13:11:29,321 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-22 13:11:29,324 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-22 13:11:29,329 [INFO] 07_validate_data – Row counts → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\table_row_counts.csv
+2026-11-22 13:11:29,365 [INFO] 07_validate_data – Missingness report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\missingness_report.csv
+2026-11-22 13:11:29,741 [INFO] 07_validate_data – Rejected records → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\rejected_records.csv (0 rows)
+2026-11-22 13:11:29,744 [INFO] 07_validate_data – Collection log → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\collection_log.csv
+2026-11-22 13:11:29,746 [INFO] 07_validate_data – Quality report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\data_quality_report.md
+2026-11-22 13:11:29,750 [INFO] 07_validate_data – Source register → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\source_register.csv
+2026-11-22 13:23:51,451 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:23:51,451 [INFO] 07_validate_data – Starting data quality validation pipeline
+2026-11-22 13:23:51,451 [INFO] 07_validate_data – ============================================================
+2026-11-22 13:23:51,633 [INFO] 07_validate_data – Loaded weather_cleaned: 157824 rows, 14 cols
+2026-11-22 13:23:51,636 [INFO] 07_validate_data – Loaded google_trends_cleaned: 2528 rows, 10 cols
+2026-11-22 13:23:51,644 [INFO] 07_validate_data – Loaded gdelt_articles_cleaned: 778 rows, 15 cols
+2026-11-22 13:23:51,646 [INFO] 07_validate_data – Loaded festival_calendar: 51 rows, 14 cols
+2026-11-22 13:23:51,650 [INFO] 07_validate_data – Row counts → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\table_row_counts.csv
+2026-11-22 13:23:51,671 [INFO] 07_validate_data – Missingness report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\missingness_report.csv
+2026-11-22 13:23:51,991 [INFO] 07_validate_data – Rejected records → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\rejected_records.csv (0 rows)
+2026-11-22 13:23:51,993 [INFO] 07_validate_data – Collection log → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\collection_log.csv
+2026-11-22 13:23:51,996 [INFO] 07_validate_data – Quality report → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\data_quality_report.md
+2026-11-22 13:23:52,001 [INFO] 07_validate_data – Source register → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\source_register.csv

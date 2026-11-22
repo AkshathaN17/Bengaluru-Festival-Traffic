@@ -4,3 +4,424 @@
 2026-11-21 11:20:38,710 [WARNING] MySQL is not accessible: Missing MySQL connection parameters (MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD).
 2026-11-21 11:20:38,719 [INFO] Saved MySQL setup guide to: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\reports\mysql_setup_guide.md
 2026-11-21 11:20:38,719 [INFO] All processed CSV data files and SQL schema scripts are ready in data/processed/ and sql/.
+2026-11-22 12:58:59,024 [WARNING] MySQL is not accessible: Missing MySQL connection parameters (MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD).
+2026-11-22 12:58:59,028 [INFO] Saved MySQL setup guide to: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\reports\mysql_setup_guide.md
+2026-11-22 12:58:59,028 [INFO] All processed CSV data files and SQL schema scripts are ready in data/processed/ and sql/.
+2026-11-22 13:06:10,566 [INFO] Successfully connected to MySQL database.
+2026-11-22 13:06:10,568 [INFO] Executing SQL file: 01_create_database.sql
+2026-11-22 13:06:10,572 [INFO] Executing SQL file: 02_create_tables.sql
+2026-11-22 13:06:10,685 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'they represent common\n--    leave-taking patterns when a weekday falls between a' at line 1")
+[SQL: they represent common
+--    leave-taking patterns when a weekday falls between a holiday and a weekend.
+-- ---------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS long_weekend_calendar (
+    lw_id                     INT          NOT NULL AUTO_INCREMENT,
+    period_start              DATE         NOT NULL COMMENT 'First day of the long weekend period',
+    period_end                DATE         NOT NULL COMMENT 'Last day of the long weekend period',
+    duration_days             INT          NOT NULL COMMENT 'Total calendar days in the period',
+    includes_official_holiday TINYINT(1)   NOT NULL DEFAULT 0
+                                  COMMENT '1 if at least one gazetted holiday falls within',
+    official_holiday_dates    JSON                  COMMENT 'Array of official holiday dates within period',
+    is_bridge_leave           TINYINT(1)   NOT NULL DEFAULT 0
+                                  COMMENT 'NOT an official holiday — common leave-taking day',
+    bridge_leave_dates        JSON                  COMMENT 'Array of likely bridge-leave dates',
+    festival_overlap          TEXT                  COMMENT 'Festival names that overlap this period',
+    notes                     TEXT                  COMMENT 'Human-readable explanation',
+    created_at                TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (lw_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+  COMMENT='Computed long-weekend periods]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,686 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'bridge leave is NOT an official holiday'' at line 1")
+[SQL: bridge leave is NOT an official holiday']
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,687 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''Google Trends weekly normalized interest (0-100)' at line 23")
+[SQL: -- ---------------------------------------------------------------------------
+-- 6. demand_weekly
+--    Google Trends weekly search-interest data for demand-proxy keywords.
+--    interest_value is a 0-100 normalized index — NOT transaction volume.
+--    Scores across different keywords/timeframes are independently normalized
+--    and are NOT directly comparable to each other.
+-- ---------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS demand_weekly (
+    demand_id       INT              NOT NULL AUTO_INCREMENT,
+    week_start      DATE             NOT NULL COMMENT 'First day (Sunday) of the ISO reporting week',
+    week_end        DATE             NOT NULL COMMENT 'Last day (Saturday) of the ISO reporting week',
+    keyword         VARCHAR(200)     NOT NULL COMMENT 'Google Trends search term',
+    demand_category VARCHAR(100)             COMMENT 'e.g. travel, food, shopping',
+    geo             VARCHAR(100)     NOT NULL COMMENT 'Google Trends geo code e.g. IN-KA',
+    interest_value  DECIMAL(5,2)     NOT NULL COMMENT '0-100 normalized search interest (not volume)',
+    source          VARCHAR(100)     NOT NULL DEFAULT 'google_trends',
+    source_file     VARCHAR(255)     NOT NULL COMMENT 'Original CSV filename from data/raw/',
+    collected_at    DATETIME                  COMMENT 'When this CSV was downloaded',
+    created_at      TIMESTAMP        NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (demand_id),
+    UNIQUE KEY uk_demand (week_start, keyword, geo, source_file)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+  COMMENT='Google Trends weekly normalized interest (0-100)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,688 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NOT transaction volume'' at line 1")
+[SQL: NOT transaction volume']
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,689 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''GDELT article metadata only' at line 25")
+[SQL: -- ---------------------------------------------------------------------------
+-- 7. text_articles
+--    Article metadata from GDELT DOC API v2.
+--    Contains titles and URLs only — no full article text.
+--    GDELT rolling window limits historical depth (~3 months from collection).
+-- ---------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS text_articles (
+    article_id      VARCHAR(50)     NOT NULL COMMENT 'UUID v4 generated at collection time',
+    title           TEXT                     COMMENT 'Article headline from GDELT',
+    url             TEXT                     COMMENT 'Full article URL',
+    domain          VARCHAR(255)             COMMENT 'Registrable domain of the publisher',
+    published_at    DATETIME                 COMMENT 'Article publication datetime (UTC)',
+    observed_at     DATETIME                 COMMENT 'When GDELT indexed the article',
+    query_keyword   VARCHAR(200)             COMMENT 'Search query used to retrieve this article',
+    festival_name   VARCHAR(100)             COMMENT 'Festival associated with query',
+    topic           VARCHAR(100)             COMMENT 'Thematic topic e.g. traffic, shopping',
+    language        VARCHAR(50)              COMMENT 'Article language code',
+    collected_at    DATETIME                 COMMENT 'Script collection timestamp (IST)',
+    relevance_flag  TINYINT(1)      NOT NULL DEFAULT 1
+                        COMMENT '1=relevant, 0=filtered out during cleaning',
+    source          VARCHAR(100)    NOT NULL DEFAULT 'gdelt_doc_api_v2',
+    created_at      TIMESTAMP       NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (article_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+  COMMENT='GDELT article metadata only]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,689 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'full text NOT available via this API'' at line 1")
+[SQL: full text NOT available via this API']
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,690 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''Open-Meteo hourly weather for 6 Bengaluru coordinates' at line 27")
+[SQL: -- ---------------------------------------------------------------------------
+-- 8. weather_hourly
+--    Hourly weather observations from Open-Meteo Historical API.
+--    Data is model-derived for coordinate points — NOT from official stations.
+-- ---------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS weather_hourly (
+    weather_id             BIGINT          NOT NULL AUTO_INCREMENT,
+    location_id            VARCHAR(50)     NOT NULL COMMENT 'FK → locations.location_id',
+    timestamp_ist          DATETIME        NOT NULL COMMENT 'Observation datetime in IST (Asia/Kolkata)',
+    temperature_2m         DECIMAL(5,2)             COMMENT '°C at 2 m above ground',
+    relative_humidity_2m   DECIMAL(5,2)             COMMENT '%% relative humidity at 2 m',
+    precipitation          DECIMAL(8,3)             COMMENT 'Total precipitation mm in the hour',
+    rain                   DECIMAL(8,3)             COMMENT 'Rain component of precipitation mm',
+    wind_speed_10m         DECIMAL(7,3)             COMMENT 'Wind speed km/h at 10 m',
+    weather_code           SMALLINT                 COMMENT 'WMO weather interpretation code',
+    data_quality_flag      TINYINT(1)      NOT NULL DEFAULT 0
+                               COMMENT '0=OK, 1=suspect (gap-filled or anomalous)',
+    source                 VARCHAR(100)    NOT NULL DEFAULT 'open_meteo_historical',
+    collected_at           DATETIME                 COMMENT 'Script collection timestamp (IST)',
+    created_at             TIMESTAMP       NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (weather_id),
+    UNIQUE KEY uk_weather (location_id, timestamp_ist),
+    CONSTRAINT fk_weather_location
+        FOREIGN KEY (location_id) REFERENCES locations(location_id)
+        ON UPDATE CASCADE ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+  COMMENT='Open-Meteo hourly weather for 6 Bengaluru coordinates]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,691 [WARNING] Warning in statement from 02_create_tables.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'model data, not official stations'' at line 1")
+[SQL: model data, not official stations']
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,691 [INFO] Executing SQL file: 03_indexes.sql
+2026-11-22 13:06:10,693 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_weather_timestamp\n    ON weather_hourly(timestamp_ist)' at line 2")
+[SQL: -- weather_hourly indexes
+CREATE INDEX IF NOT EXISTS idx_weather_timestamp
+    ON weather_hourly(timestamp_ist)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,694 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_weather_location_time\n    ON weather_hourly(location_id, times' at line 1")
+[SQL: CREATE INDEX IF NOT EXISTS idx_weather_location_time
+    ON weather_hourly(location_id, timestamp_ist)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,694 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_demand_week\n    ON demand_weekly(week_start)' at line 2")
+[SQL: -- demand_weekly indexes
+CREATE INDEX IF NOT EXISTS idx_demand_week
+    ON demand_weekly(week_start)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,695 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_demand_keyword\n    ON demand_weekly(keyword)' at line 1")
+[SQL: CREATE INDEX IF NOT EXISTS idx_demand_keyword
+    ON demand_weekly(keyword)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,695 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_articles_published\n    ON text_articles(published_at)' at line 2")
+[SQL: -- text_articles indexes
+CREATE INDEX IF NOT EXISTS idx_articles_published
+    ON text_articles(published_at)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,695 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_articles_festival\n    ON text_articles(festival_name)' at line 1")
+[SQL: CREATE INDEX IF NOT EXISTS idx_articles_festival
+    ON text_articles(festival_name)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,696 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_calendar_date\n    ON festival_calendar(event_date)' at line 2")
+[SQL: -- festival_calendar indexes
+CREATE INDEX IF NOT EXISTS idx_calendar_date
+    ON festival_calendar(event_date)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,696 [WARNING] Warning in statement from 03_indexes.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_longweekend_start\n    ON long_weekend_calendar(period_start)' at line 2")
+[SQL: -- long_weekend_calendar indexes
+CREATE INDEX IF NOT EXISTS idx_longweekend_start
+    ON long_weekend_calendar(period_start)]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,697 [INFO] Executing SQL file: 05_data_dictionary.sql
+2026-11-22 13:06:10,726 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''City name' at line 11")
+[SQL: -- ---------------------------------------------------------------------------
+-- locations
+-- ---------------------------------------------------------------------------
+INSERT IGNORE INTO data_dictionary
+    (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
+VALUES
+('locations','location_id',   'VARCHAR(50)',   1,0,0,'Short snake_case identifier e.g. central, whitefield','scripts/08_load_mysql.py'),
+('locations','location_name', 'VARCHAR(200)',  0,0,0,'Human-readable area name within Bengaluru','scripts/08_load_mysql.py'),
+('locations','latitude',      'DECIMAL(9,6)',  0,0,0,'WGS-84 latitude of the extraction coordinate','scripts/08_load_mysql.py'),
+('locations','longitude',     'DECIMAL(9,6)',  0,0,0,'WGS-84 longitude of the extraction coordinate','scripts/08_load_mysql.py'),
+('locations','city',          'VARCHAR(100)',  0,0,0,'City name]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,727 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'always Bengaluru for this project','scripts/08_load_mysql.py'),\n('locations','st' at line 1")
+[SQL: always Bengaluru for this project','scripts/08_load_mysql.py'),
+('locations','state',         'VARCHAR(100)',  0,0,0,'State name]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,727 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'always Karnataka for this project','scripts/08_load_mysql.py'),\n('locations','co' at line 1")
+[SQL: always Karnataka for this project','scripts/08_load_mysql.py'),
+('locations','country',       'VARCHAR(100)',  0,0,0,'Country name]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,728 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'always India for this project','scripts/08_load_mysql.py'),\n('locations','locati' at line 1")
+[SQL: always India for this project','scripts/08_load_mysql.py'),
+('locations','location_type', 'VARCHAR(100)',  0,0,0,'Coordinate-based extraction point, NOT an official weather station','scripts/08_load_mysql.py'),
+('locations','created_at',    'TIMESTAMP',     0,0,0,'Row creation timestamp','scripts/08_load_mysql.py')]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,729 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''The calendar date' at line 7")
+[SQL: -- ---------------------------------------------------------------------------
+-- date_dimension
+-- ---------------------------------------------------------------------------
+INSERT IGNORE INTO data_dictionary
+    (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
+VALUES
+('date_dimension','date_key',    'DATE',        1,0,0,'The calendar date]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,729 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'serves as primary key','scripts/08_load_mysql.py'),\n('date_dimension','year',   ' at line 1")
+[SQL: serves as primary key','scripts/08_load_mysql.py'),
+('date_dimension','year',        'INT',          0,0,0,'4-digit calendar year','scripts/08_load_mysql.py'),
+('date_dimension','month',       'INT',          0,0,0,'Month number 1-12','scripts/08_load_mysql.py'),
+('date_dimension','day',         'INT',          0,0,0,'Day of month 1-31','scripts/08_load_mysql.py'),
+('date_dimension','day_of_week', 'TINYINT',      0,0,0,'ISO weekday 0=Monday to 6=Sunday','scripts/08_load_mysql.py'),
+('date_dimension','week_number', 'INT',          0,0,0,'ISO 8601 week number within the year','scripts/08_load_mysql.py'),
+('date_dimension','week_start',  'DATE',         0,0,0,'Monday of the ISO week containing this date','scripts/08_load_mysql.py'),
+('date_dimension','week_end',    'DATE',         0,0,0,'Sunday of the ISO week containing this date','scripts/08_load_mysql.py'),
+('date_dimension','is_weekend',  'TINYINT(1)',   0,0,0,'1 if Saturday or Sunday, else 0','scripts/08_load_mysql.py'),
+('date_dimension','quarter',     'TINYINT',      0,0,0,'Calendar quarter 1-4','scripts/08_load_mysql.py'),
+('date_dimension','month_name',  'VARCHAR(20)',  0,0,0,'Full English month name e.g. January','scripts/08_load_mysql.py'),
+('date_dimension','day_name',    'VARCHAR(20)',  0,0,0,'Full English weekday name e.g. Monday','scripts/08_load_mysql.py'),
+('date_dimension','created_at',  'TIMESTAMP',    0,0,0,'Row creation timestamp','scripts/08_load_mysql.py')]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,730 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''Primary state of observance' at line 12")
+[SQL: -- ---------------------------------------------------------------------------
+-- festival_calendar
+-- ---------------------------------------------------------------------------
+INSERT IGNORE INTO data_dictionary
+    (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
+VALUES
+('festival_calendar','event_id',              'VARCHAR(50)',   1,0,0,'Unique event identifier e.g. diwali_2022','scripts/05_build_festival_calendar.py'),
+('festival_calendar','event_name',            'VARCHAR(200)',  0,0,0,'Official or common festival/holiday name','scripts/05_build_festival_calendar.py'),
+('festival_calendar','event_date',            'DATE',          0,0,0,'Primary observance date for the event','scripts/05_build_festival_calendar.py'),
+('festival_calendar','event_type',            'VARCHAR(50)',   0,0,1,'High-level type: religious, national, regional, public','scripts/05_build_festival_calendar.py'),
+('festival_calendar','festival_category',     'VARCHAR(100)',  0,0,1,'Cultural category: Hindu, Muslim, Christian, Secular etc.','scripts/05_build_festival_calendar.py'),
+('festival_calendar','state',                 'VARCHAR(100)',  0,0,1,'Primary state of observance]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,730 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NULL if nationwide','scripts/05_build_festival_calendar.py'),\n('festival_calenda' at line 1")
+[SQL: NULL if nationwide','scripts/05_build_festival_calendar.py'),
+('festival_calendar','official_holiday_flag', 'TINYINT(1)',    0,0,0,'1 = Gazetted/official public holiday in Karnataka','scripts/05_build_festival_calendar.py'),
+('festival_calendar','start_date',            'DATE',          0,0,1,'First day of multi-day festival]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,730 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NULL if single-day','scripts/05_build_festival_calendar.py'),\n('festival_calenda' at line 1")
+[SQL: NULL if single-day','scripts/05_build_festival_calendar.py'),
+('festival_calendar','end_date',              'DATE',          0,0,1,'Last day of multi-day festival]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,732 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NULL if single-day','scripts/05_build_festival_calendar.py'),\n('festival_calenda' at line 1")
+[SQL: NULL if single-day','scripts/05_build_festival_calendar.py'),
+('festival_calendar','duration_days',         'INT',           0,0,1,'Number of calendar days the event spans','scripts/05_build_festival_calendar.py'),
+('festival_calendar','source_url',            'TEXT',          0,0,1,'Reference URL used to verify the date','scripts/05_build_festival_calendar.py'),
+('festival_calendar','verification_status',   'VARCHAR(50)',   0,0,1,'verified / unverified / approximate','scripts/05_build_festival_calendar.py'),
+('festival_calendar','notes',                 'TEXT',          0,0,1,'Free-text caveats, alternate names, or caveats','scripts/05_build_festival_calendar.py'),
+('festival_calendar','created_at',            'TIMESTAMP',     0,0,0,'Row creation timestamp','scripts/05_build_festival_calendar.py')]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,734 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''Normalized search interest 0-100' at line 13")
+[SQL: -- ---------------------------------------------------------------------------
+-- demand_weekly
+-- ---------------------------------------------------------------------------
+INSERT IGNORE INTO data_dictionary
+    (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
+VALUES
+('demand_weekly','demand_id',       'INT AUTO_INCREMENT', 1,0,0,'Surrogate primary key','scripts/04_process_google_trends.py'),
+('demand_weekly','week_start',      'DATE',               0,0,0,'First day (Sunday per Google Trends) of the reporting week','scripts/04_process_google_trends.py'),
+('demand_weekly','week_end',        'DATE',               0,0,0,'Last day (Saturday per Google Trends) of the reporting week','scripts/04_process_google_trends.py'),
+('demand_weekly','keyword',         'VARCHAR(200)',        0,0,0,'Google Trends search term exactly as entered','scripts/04_process_google_trends.py'),
+('demand_weekly','demand_category', 'VARCHAR(100)',        0,0,1,'Analyst-assigned category: travel, food, shopping, accommodation','scripts/04_process_google_trends.py'),
+('demand_weekly','geo',             'VARCHAR(100)',        0,0,0,'Google Trends geo filter code e.g. IN-KA for Karnataka','scripts/04_process_google_trends.py'),
+('demand_weekly','interest_value',  'DECIMAL(5,2)',        0,0,0,'Normalized search interest 0-100]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,734 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NOT transaction volume' at line 1")
+[SQL: NOT transaction volume]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,735 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'not cross-keyword comparable','scripts/04_process_google_trends.py'),\n('demand_w' at line 1")
+[SQL: not cross-keyword comparable','scripts/04_process_google_trends.py'),
+('demand_weekly','source',          'VARCHAR(100)',        0,0,0,'Always google_trends for this table','scripts/04_process_google_trends.py'),
+('demand_weekly','source_file',     'VARCHAR(255)',        0,0,0,'Original CSV filename from data/raw/google_trends/','scripts/04_process_google_trends.py'),
+('demand_weekly','collected_at',    'DATETIME',            0,0,1,'Datetime when the Google Trends CSV was downloaded (manual)','scripts/04_process_google_trends.py'),
+('demand_weekly','created_at',      'TIMESTAMP',           0,0,0,'Row creation timestamp','scripts/04_process_google_trends.py')]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,735 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''UUID v4 generated at collection time' at line 7")
+[SQL: -- ---------------------------------------------------------------------------
+-- text_articles
+-- ---------------------------------------------------------------------------
+INSERT IGNORE INTO data_dictionary
+    (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
+VALUES
+('text_articles','article_id',    'VARCHAR(50)',   1,0,0,'UUID v4 generated at collection time]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,736 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'stable across reruns','scripts/03_collect_gdelt.py'),\n('text_articles','title', ' at line 1")
+[SQL: stable across reruns','scripts/03_collect_gdelt.py'),
+('text_articles','title',         'TEXT',           0,0,1,'Article headline as returned by GDELT DOC API','scripts/03_collect_gdelt.py'),
+('text_articles','url',           'TEXT',           0,0,1,'Full URL to the article]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,736 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'full text NOT stored','scripts/03_collect_gdelt.py'),\n('text_articles','domain',' at line 1")
+[SQL: full text NOT stored','scripts/03_collect_gdelt.py'),
+('text_articles','domain',        'VARCHAR(255)',   0,0,1,'Registrable domain extracted from URL','scripts/03_collect_gdelt.py'),
+('text_articles','published_at',  'DATETIME',       0,0,1,'Article publication datetime in UTC as reported by GDELT','scripts/03_collect_gdelt.py'),
+('text_articles','observed_at',   'DATETIME',       0,0,1,'Datetime GDELT first indexed the article','scripts/03_collect_gdelt.py'),
+('text_articles','query_keyword', 'VARCHAR(200)',   0,0,1,'Exact search query string submitted to GDELT DOC API','scripts/03_collect_gdelt.py'),
+('text_articles','festival_name', 'VARCHAR(100)',   0,0,1,'Festival name parsed from query_keyword','scripts/03_collect_gdelt.py'),
+('text_articles','topic',         'VARCHAR(100)',   0,0,1,'Thematic topic parsed from query: traffic, shopping, travel etc.','scripts/03_collect_gdelt.py'),
+('text_articles','language',      'VARCHAR(50)',    0,0,1,'ISO 639-1 language code of the article','scripts/03_collect_gdelt.py'),
+('text_articles','collected_at',  'DATETIME',       0,0,1,'IST timestamp of the collection script run','scripts/03_collect_gdelt.py'),
+('text_articles','relevance_flag','TINYINT(1)',     0,0,0,'1=relevant, 0=filtered out during cleaning step','scripts/06_clean_all_data.py'),
+('text_articles','source',        'VARCHAR(100)',   0,0,0,'Always gdelt_doc_api_v2 for this table','scripts/03_collect_gdelt.py'),
+('text_articles','created_at',    'TIMESTAMP',      0,0,0,'Row creation timestamp','scripts/08_load_mysql.py')]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,737 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''FK to locations.location_id' at line 8")
+[SQL: -- ---------------------------------------------------------------------------
+-- weather_hourly
+-- ---------------------------------------------------------------------------
+INSERT IGNORE INTO data_dictionary
+    (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
+VALUES
+('weather_hourly','weather_id',           'BIGINT AUTO_INCREMENT', 1,0,0,'Surrogate primary key','scripts/02_collect_weather.py'),
+('weather_hourly','location_id',          'VARCHAR(50)',            0,1,0,'FK to locations.location_id]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,737 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'identifies the extraction coordinate','scripts/02_collect_weather.py'),\n('weathe' at line 1")
+[SQL: identifies the extraction coordinate','scripts/02_collect_weather.py'),
+('weather_hourly','timestamp_ist',        'DATETIME',               0,0,0,'Observation datetime in IST (Asia/Kolkata UTC+5:30)','scripts/02_collect_weather.py'),
+('weather_hourly','temperature_2m',       'DECIMAL(5,2)',           0,0,1,'Air temperature in °C at 2 m above ground level','Open-Meteo Historical API'),
+('weather_hourly','relative_humidity_2m', 'DECIMAL(5,2)',           0,0,1,'Relative humidity in %% at 2 m above ground level','Open-Meteo Historical API'),
+('weather_hourly','precipitation',        'DECIMAL(8,3)',           0,0,1,'Total precipitation in mm accumulated over the hour','Open-Meteo Historical API'),
+('weather_hourly','rain',                 'DECIMAL(8,3)',           0,0,1,'Rain component of precipitation in mm (excludes snow/ice)','Open-Meteo Historical API'),
+('weather_hourly','wind_speed_10m',       'DECIMAL(7,3)',           0,0,1,'Wind speed in km/h at 10 m above ground level','Open-Meteo Historical API'),
+('weather_hourly','weather_code',         'SMALLINT',               0,0,1,'WMO weather interpretation code (0=clear, 95=thunderstorm etc.)','Open-Meteo Historical API'),
+('weather_hourly','data_quality_flag',    'TINYINT(1)',             0,0,0,'0=OK, 1=suspect (gap-filled or statistical anomaly detected)','scripts/06_clean_all_data.py'),
+('weather_hourly','source',               'VARCHAR(100)',           0,0,0,'Always open_meteo_historical]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:06:10,738 [WARNING] Warning in statement from 05_data_dictionary.sql: (pymysql.err.ProgrammingError) (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'model data not official station','scripts/02_collect_weather.py'),\n('weather_hou' at line 1")
+[SQL: model data not official station','scripts/02_collect_weather.py'),
+('weather_hourly','collected_at',         'DATETIME',               0,0,1,'IST timestamp when collection script retrieved this record','scripts/02_collect_weather.py'),
+('weather_hourly','created_at',           'TIMESTAMP',              0,0,0,'Row insertion timestamp','scripts/08_load_mysql.py')]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-11-22 13:16:40,671 [INFO] Successfully connected to MySQL database.
+2026-11-22 13:16:40,672 [INFO] Executing SQL file: 01_create_database.sql
+2026-11-22 13:16:40,682 [INFO] Executing SQL file: 02_create_tables.sql
+2026-11-22 13:16:40,825 [INFO] Executing SQL file: 03_indexes.sql
+2026-11-22 13:16:40,953 [INFO] Executing SQL file: 05_data_dictionary.sql
+2026-11-22 13:16:41,009 [INFO] Loaded 4 source registry records.
+2026-11-22 13:16:41,023 [INFO] Loaded 6 locations.
+2026-11-22 13:16:41,929 [INFO] Loaded 1096 date dimension records.
+2026-11-22 13:16:41,989 [INFO] Loaded 51 festival calendar records.
+2026-11-22 13:21:23,328 [INFO] Successfully connected to MySQL database.
+2026-11-22 13:21:23,329 [INFO] Executing SQL file: 01_create_database.sql
+2026-11-22 13:21:23,333 [INFO] Executing SQL file: 02_create_tables.sql
+2026-11-22 13:21:23,355 [INFO] Executing SQL file: 03_indexes.sql
+2026-11-22 13:21:23,366 [INFO] Executing SQL file: 05_data_dictionary.sql
+2026-11-22 13:21:23,400 [INFO] Loaded 4 source registry records.
+2026-11-22 13:21:23,412 [INFO] Loaded 6 locations.
+2026-11-22 13:21:24,274 [INFO] Loaded 1096 date dimension records.
+2026-11-22 13:21:24,330 [INFO] Loaded 51 festival calendar records.
+2026-11-22 13:22:50,100 [INFO] Successfully connected to MySQL database.
+2026-11-22 13:22:50,100 [INFO] Executing SQL file: 01_create_database.sql
+2026-11-22 13:22:50,112 [INFO] Executing SQL file: 02_create_tables.sql
+2026-11-22 13:22:50,132 [INFO] Executing SQL file: 03_indexes.sql
+2026-11-22 13:22:50,146 [INFO] Executing SQL file: 05_data_dictionary.sql
+2026-11-22 13:22:50,182 [INFO] Loaded 4 source registry records.
+2026-11-22 13:22:50,193 [INFO] Loaded 6 locations.
+2026-11-22 13:22:50,978 [INFO] Loaded 1096 date dimension records.
+2026-11-22 13:22:51,032 [INFO] Loaded 51 festival calendar records.
+2026-11-22 13:22:51,072 [INFO] Loaded 190 long weekend records.
+2026-11-22 13:22:51,588 [INFO] Loaded 2528 demand_weekly records.
+2026-11-22 13:22:51,805 [INFO] Loaded 778 text_articles records.
+2026-11-22 13:22:51,811 [INFO] Loading weather_hourly from C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\weather_cleaned.csv in chunks of 10000...
+2026-11-22 13:22:52,655 [INFO] Inserted 10000 weather records so far...
+2026-11-22 13:22:53,461 [INFO] Inserted 20000 weather records so far...
+2026-11-22 13:22:54,282 [INFO] Inserted 30000 weather records so far...
+2026-11-22 13:22:55,062 [INFO] Inserted 40000 weather records so far...
+2026-11-22 13:22:55,849 [INFO] Inserted 50000 weather records so far...
+2026-11-22 13:22:56,613 [INFO] Inserted 60000 weather records so far...
+2026-11-22 13:22:57,396 [INFO] Inserted 70000 weather records so far...
+2026-11-22 13:22:58,213 [INFO] Inserted 80000 weather records so far...
+2026-11-22 13:22:58,992 [INFO] Inserted 90000 weather records so far...
+2026-11-22 13:22:59,722 [INFO] Inserted 100000 weather records so far...
+2026-11-22 13:23:00,587 [INFO] Inserted 110000 weather records so far...
+2026-11-22 13:23:01,312 [INFO] Inserted 120000 weather records so far...
+2026-11-22 13:23:02,102 [INFO] Inserted 130000 weather records so far...
+2026-11-22 13:23:02,858 [INFO] Inserted 140000 weather records so far...
+2026-11-22 13:23:03,589 [INFO] Inserted 150000 weather records so far...
+2026-11-22 13:23:04,196 [INFO] Inserted 157824 weather records so far...
+2026-11-22 13:23:04,200 [INFO] Executing SQL validation queries...
+2026-11-22 13:23:04,239 [INFO] Query 2 returned 8 row(s): [('date_dimension', 1096), ('demand_weekly', 2528), ('festival_calendar', 51)]
+2026-11-22 13:23:04,248 [INFO] Query 3 returned 6 row(s): [('date_dimension', datetime.date(2022, 1, 1), datetime.date(2024, 12, 31), 1096), ('demand_weekly', datetime.date(2021, 12, 20), datetime.date(2024, 12, 29), 1106), ('festival_calendar', datetime.date(2022, 1, 14), datetime.date(2024, 12, 25), 1077)]
+2026-11-22 13:23:04,382 [INFO] Query 4 returned 0 row(s): []
+2026-11-22 13:23:04,394 [INFO] Query 5 returned 1 row(s): [(778, Decimal('0'), Decimal('0'), Decimal('0'), Decimal('0.00'))]
+2026-11-22 13:23:04,696 [INFO] Query 6 returned 6 row(s): [('central', 'Central Bengaluru (MG Road / Vidhana Soudha)', 26304, 26298, -6, Decimal('100.02'), datetime.date(2022, 1, 1), datetime.date(2024, 12, 31)), ('hebbal', 'Hebbal (North Bengaluru)', 26304, 26298, -6, Decimal('100.02'), datetime.date(2022, 1, 1), datetime.date(2024, 12, 31)), ('kengeri', 'Kengeri (South-West Bengaluru)', 26304, 26298, -6, Decimal('100.02'), datetime.date(2022, 1, 1), datetime.date(2024, 12, 31))]
+2026-11-22 13:23:04,765 [INFO] Query 7 returned 0 row(s): []
+2026-11-22 13:23:05,054 [INFO] Query 8 returned 6 row(s): [('central', 'Central Bengaluru (MG Road / Vidhana Soudha)', 26304), ('hebbal', 'Hebbal (North Bengaluru)', 26304), ('kengeri', 'Kengeri (South-West Bengaluru)', 26304)]
+2026-11-22 13:23:05,416 [INFO] Query 9 returned 6 row(s): [('central', 26304, Decimal('0'), Decimal('0.00'), Decimal('0'), Decimal('0'), Decimal('0')), ('hebbal', 26304, Decimal('0'), Decimal('0.00'), Decimal('0'), Decimal('0'), Decimal('0')), ('kengeri', 26304, Decimal('0'), Decimal('0.00'), Decimal('0'), Decimal('0'), Decimal('0'))]
+2026-11-22 13:23:05,439 [INFO] Query 10 returned 3 row(s): [(2022, 17, Decimal('15'), Decimal('0'), Decimal('0'), Decimal('0'), datetime.date(2022, 1, 14), datetime.date(2022, 12, 25)), (2023, 17, Decimal('15'), Decimal('0'), Decimal('0'), Decimal('0'), datetime.date(2023, 1, 14), datetime.date(2023, 12, 25)), (2024, 17, Decimal('15'), Decimal('0'), Decimal('0'), Decimal('0'), datetime.date(2024, 1, 15), datetime.date(2024, 12, 25))]
+2026-11-22 13:23:05,439 [INFO] Query 11 returned 5 row(s): [('Hindu', 24, Decimal('18'), datetime.date(2022, 1, 14), datetime.date(2024, 11, 1)), ('National', 9, Decimal('9'), datetime.date(2022, 1, 26), datetime.date(2024, 8, 15)), ('Islamic', 9, Decimal('9'), datetime.date(2022, 5, 3), datetime.date(2024, 7, 17))]
+2026-11-22 13:23:05,439 [INFO] MySQL database loading and validation completed successfully.
+2026-11-22 13:23:54,352 [INFO] Successfully connected to MySQL database.
+2026-11-22 13:23:54,352 [INFO] Executing SQL file: 01_create_database.sql
+2026-11-22 13:23:54,371 [INFO] Executing SQL file: 02_create_tables.sql
+2026-11-22 13:23:54,391 [INFO] Executing SQL file: 03_indexes.sql
+2026-11-22 13:23:54,404 [INFO] Executing SQL file: 05_data_dictionary.sql
+2026-11-22 13:23:54,435 [INFO] Loaded 4 source registry records.
+2026-11-22 13:23:54,445 [INFO] Loaded 6 locations.
+2026-11-22 13:23:55,231 [INFO] Loaded 1096 date dimension records.
+2026-11-22 13:23:55,299 [INFO] Loaded 51 festival calendar records.
+2026-11-22 13:23:55,324 [INFO] Loaded 190 long weekend records.
+2026-11-22 13:23:55,630 [INFO] Loaded 2528 demand_weekly records.
+2026-11-22 13:23:55,781 [INFO] Loaded 778 text_articles records.
+2026-11-22 13:23:55,781 [INFO] Loading weather_hourly from C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\weather_cleaned.csv in chunks of 10000...
+2026-11-22 13:23:56,932 [INFO] Inserted 10000 weather records so far...
+2026-11-22 13:23:58,089 [INFO] Inserted 20000 weather records so far...
+2026-11-22 13:23:59,181 [INFO] Inserted 30000 weather records so far...
+2026-11-22 13:24:00,321 [INFO] Inserted 40000 weather records so far...
+2026-11-22 13:24:01,421 [INFO] Inserted 50000 weather records so far...
+2026-11-22 13:24:02,568 [INFO] Inserted 60000 weather records so far...
+2026-11-22 13:24:03,647 [INFO] Inserted 70000 weather records so far...
+2026-11-22 13:24:04,781 [INFO] Inserted 80000 weather records so far...
+2026-11-22 13:24:05,851 [INFO] Inserted 90000 weather records so far...
+2026-11-22 13:24:07,013 [INFO] Inserted 100000 weather records so far...
+2026-11-22 13:24:08,151 [INFO] Inserted 110000 weather records so far...
+2026-11-22 13:24:09,301 [INFO] Inserted 120000 weather records so far...
+2026-11-22 13:24:10,412 [INFO] Inserted 130000 weather records so far...
+2026-11-22 13:24:11,603 [INFO] Inserted 140000 weather records so far...
+2026-11-22 13:24:12,691 [INFO] Inserted 150000 weather records so far...
+2026-11-22 13:24:13,598 [INFO] Inserted 157824 weather records so far...
+2026-11-22 13:24:13,607 [INFO] Executing SQL validation queries...
+2026-11-22 13:24:13,662 [INFO] Query 2 returned 8 row(s): [('date_dimension', 1096), ('demand_weekly', 2528), ('festival_calendar', 102)]
+2026-11-22 13:24:13,668 [INFO] Query 3 returned 6 row(s): [('date_dimension', datetime.date(2022, 1, 1), datetime.date(2024, 12, 31), 1096), ('demand_weekly', datetime.date(2021, 12, 20), datetime.date(2024, 12, 29), 1106), ('festival_calendar', datetime.date(2022, 1, 14), datetime.date(2024, 12, 25), 1077)]
+2026-11-22 13:24:13,811 [INFO] Query 4 returned 0 row(s): []
+2026-11-22 13:24:13,819 [INFO] Query 5 returned 1 row(s): [(778, Decimal('0'), Decimal('0'), Decimal('0'), Decimal('0.00'))]
+2026-11-22 13:24:14,102 [INFO] Query 6 returned 6 row(s): [('central', 'Central Bengaluru (MG Road / Vidhana Soudha)', 26304, 26298, -6, Decimal('100.02'), datetime.date(2022, 1, 1), datetime.date(2024, 12, 31)), ('hebbal', 'Hebbal (North Bengaluru)', 26304, 26298, -6, Decimal('100.02'), datetime.date(2022, 1, 1), datetime.date(2024, 12, 31)), ('kengeri', 'Kengeri (South-West Bengaluru)', 26304, 26298, -6, Decimal('100.02'), datetime.date(2022, 1, 1), datetime.date(2024, 12, 31))]
+2026-11-22 13:24:14,171 [INFO] Query 7 returned 0 row(s): []
+2026-11-22 13:24:14,411 [INFO] Query 8 returned 6 row(s): [('central', 'Central Bengaluru (MG Road / Vidhana Soudha)', 26304), ('hebbal', 'Hebbal (North Bengaluru)', 26304), ('kengeri', 'Kengeri (South-West Bengaluru)', 26304)]
+2026-11-22 13:24:14,751 [INFO] Query 9 returned 6 row(s): [('central', 26304, Decimal('0'), Decimal('0.00'), Decimal('0'), Decimal('0'), Decimal('0')), ('hebbal', 26304, Decimal('0'), Decimal('0.00'), Decimal('0'), Decimal('0'), Decimal('0')), ('kengeri', 26304, Decimal('0'), Decimal('0.00'), Decimal('0'), Decimal('0'), Decimal('0'))]
+2026-11-22 13:24:14,751 [INFO] Query 10 returned 3 row(s): [(2022, 34, Decimal('30'), Decimal('0'), Decimal('0'), Decimal('0'), datetime.date(2022, 1, 14), datetime.date(2022, 12, 25)), (2023, 34, Decimal('30'), Decimal('0'), Decimal('0'), Decimal('0'), datetime.date(2023, 1, 14), datetime.date(2023, 12, 25)), (2024, 34, Decimal('30'), Decimal('0'), Decimal('0'), Decimal('0'), datetime.date(2024, 1, 15), datetime.date(2024, 12, 25))]
+2026-11-22 13:24:14,751 [INFO] Query 11 returned 5 row(s): [('Hindu', 48, Decimal('36'), datetime.date(2022, 1, 14), datetime.date(2024, 11, 1)), ('National', 18, Decimal('18'), datetime.date(2022, 1, 26), datetime.date(2024, 8, 15)), ('Islamic', 18, Decimal('18'), datetime.date(2022, 5, 3), datetime.date(2024, 7, 17))]
+2026-11-22 13:24:14,755 [INFO] MySQL database loading and validation completed successfully.

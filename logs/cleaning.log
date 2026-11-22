@@ -38,3 +38,102 @@
 2026-11-21 11:20:33,810 [INFO] 06_clean_all_data – GDELT cleaned → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\gdelt_articles_cleaned.csv (778 rows)
 2026-11-21 11:20:33,926 [INFO] 06_clean_all_data – Festival calendar validated → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\festival_calendar.csv (51 rows, 0 flagged)
 2026-11-21 11:20:33,926 [INFO] 06_clean_all_data – Cleaning log written → E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\cleaning_log.json
+2026-11-22 12:58:48,633 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 12:58:48,634 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-22 12:58:48,634 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 12:58:48,634 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-22 12:58:48,694 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-22 12:58:48,694 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-22 12:58:48,756 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-22 12:58:48,756 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-22 12:58:48,814 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-22 12:58:48,814 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-22 12:58:48,861 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-22 12:58:48,863 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-22 12:58:48,913 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-22 12:58:48,913 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-22 12:58:48,961 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-22 12:58:52,357 [INFO] 06_clean_all_data – Weather cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-22 12:58:52,374 [WARNING] 06_clean_all_data – Corrected 2528 week_start values to Monday.
+2026-11-22 12:58:52,398 [INFO] 06_clean_all_data – Google Trends cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\google_trends_cleaned.csv (2528 rows)
+2026-11-22 12:58:52,834 [INFO] 06_clean_all_data – GDELT cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-22 12:58:52,924 [INFO] 06_clean_all_data – Festival calendar validated → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-22 12:58:52,926 [INFO] 06_clean_all_data – Cleaning log written → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\cleaning_log.json
+2026-11-22 13:02:26,413 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:02:26,413 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-22 13:02:26,413 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:02:26,414 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-22 13:02:26,505 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-22 13:02:26,505 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-22 13:02:26,577 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-22 13:02:26,578 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-22 13:02:26,658 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-22 13:02:26,659 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-22 13:02:26,743 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-22 13:02:26,743 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-22 13:02:26,830 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-22 13:02:26,830 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-22 13:02:26,903 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-22 13:02:30,495 [INFO] 06_clean_all_data – Weather cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-22 13:02:30,525 [WARNING] 06_clean_all_data – Corrected 2528 week_start values to Monday.
+2026-11-22 13:02:30,552 [INFO] 06_clean_all_data – Google Trends cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\google_trends_cleaned.csv (2528 rows)
+2026-11-22 13:02:31,118 [INFO] 06_clean_all_data – GDELT cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-22 13:02:31,195 [INFO] 06_clean_all_data – Festival calendar validated → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-22 13:02:31,196 [INFO] 06_clean_all_data – Cleaning log written → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\cleaning_log.json
+2026-11-22 13:06:04,286 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:06:04,286 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-22 13:06:04,286 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:06:04,288 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-22 13:06:04,347 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-22 13:06:04,348 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-22 13:06:04,413 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-22 13:06:04,414 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-22 13:06:04,469 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-22 13:06:04,469 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-22 13:06:04,519 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-22 13:06:04,519 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-22 13:06:04,574 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-22 13:06:04,574 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-22 13:06:04,632 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:15,573 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:11:15,573 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-22 13:11:15,574 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:11:15,575 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-22 13:11:15,670 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:15,672 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-22 13:11:15,742 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:15,742 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-22 13:11:15,814 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:15,815 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-22 13:11:15,883 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:15,884 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-22 13:11:15,948 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:15,950 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-22 13:11:16,013 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-22 13:11:19,325 [INFO] 06_clean_all_data – Weather cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-22 13:11:19,344 [WARNING] 06_clean_all_data – Corrected 2528 week_start values to Monday.
+2026-11-22 13:11:19,373 [INFO] 06_clean_all_data – Google Trends cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\google_trends_cleaned.csv (2528 rows)
+2026-11-22 13:11:19,853 [INFO] 06_clean_all_data – GDELT cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-22 13:11:19,932 [INFO] 06_clean_all_data – Festival calendar validated → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-22 13:11:19,933 [INFO] 06_clean_all_data – Cleaning log written → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\cleaning_log.json
+2026-11-22 13:23:46,043 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:23:46,043 [INFO] 06_clean_all_data – Starting master data cleaning pipeline
+2026-11-22 13:23:46,043 [INFO] 06_clean_all_data – ============================================================
+2026-11-22 13:23:46,043 [INFO] 06_clean_all_data – Loading weather data for central …
+2026-11-22 13:23:46,108 [INFO] 06_clean_all_data – [central] rows=26304 flagged=0 dupes=0
+2026-11-22 13:23:46,108 [INFO] 06_clean_all_data – Loading weather data for hebbal …
+2026-11-22 13:23:46,158 [INFO] 06_clean_all_data – [hebbal] rows=26304 flagged=0 dupes=0
+2026-11-22 13:23:46,158 [INFO] 06_clean_all_data – Loading weather data for whitefield …
+2026-11-22 13:23:46,215 [INFO] 06_clean_all_data – [whitefield] rows=26304 flagged=0 dupes=0
+2026-11-22 13:23:46,215 [INFO] 06_clean_all_data – Loading weather data for silk_board …
+2026-11-22 13:23:46,286 [INFO] 06_clean_all_data – [silk_board] rows=26304 flagged=0 dupes=0
+2026-11-22 13:23:46,286 [INFO] 06_clean_all_data – Loading weather data for yeshwanthpur …
+2026-11-22 13:23:46,340 [INFO] 06_clean_all_data – [yeshwanthpur] rows=26304 flagged=0 dupes=0
+2026-11-22 13:23:46,340 [INFO] 06_clean_all_data – Loading weather data for kengeri …
+2026-11-22 13:23:46,407 [INFO] 06_clean_all_data – [kengeri] rows=26304 flagged=0 dupes=0
+2026-11-22 13:23:49,741 [INFO] 06_clean_all_data – Weather cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\weather_cleaned.csv (157824 rows)
+2026-11-22 13:23:49,760 [WARNING] 06_clean_all_data – Corrected 2528 week_start values to Monday.
+2026-11-22 13:23:49,785 [INFO] 06_clean_all_data – Google Trends cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\google_trends_cleaned.csv (2528 rows)
+2026-11-22 13:23:50,241 [INFO] 06_clean_all_data – GDELT cleaned → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\gdelt_articles_cleaned.csv (778 rows)
+2026-11-22 13:23:50,321 [INFO] 06_clean_all_data – Festival calendar validated → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv (51 rows, 0 flagged)
+2026-11-22 13:23:50,321 [INFO] 06_clean_all_data – Cleaning log written → C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\cleaning_log.json

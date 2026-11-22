@@ -45,7 +45,7 @@ VALUES
 ('source_registry','record_count',        'INT',                  0,0,1,'Number of data records in the file','scripts/08_load_mysql.py'),
 ('source_registry','license_info',        'TEXT',                 0,0,1,'License or terms-of-use text for this source','scripts/08_load_mysql.py'),
 ('source_registry','limitations',         'TEXT',                 0,0,1,'Known limitations or caveats of the data source','scripts/08_load_mysql.py'),
-('source_registry','collection_status',   'VARCHAR(50)',          0,0,1,'SUCCESS / PARTIAL / FAILED','scripts/08_load_mysql.py'),
+('source_registry','collection_status',   'VARCHAR(100)',         0,0,1,'SUCCESS / PARTIAL / FAILED','scripts/08_load_mysql.py'),
 ('source_registry','created_at',          'TIMESTAMP',            0,0,0,'Row creation timestamp','scripts/08_load_mysql.py');
 
 -- ---------------------------------------------------------------------------
@@ -58,9 +58,9 @@ VALUES
 ('locations','location_name', 'VARCHAR(200)',  0,0,0,'Human-readable area name within Bengaluru','scripts/08_load_mysql.py'),
 ('locations','latitude',      'DECIMAL(9,6)',  0,0,0,'WGS-84 latitude of the extraction coordinate','scripts/08_load_mysql.py'),
 ('locations','longitude',     'DECIMAL(9,6)',  0,0,0,'WGS-84 longitude of the extraction coordinate','scripts/08_load_mysql.py'),
-('locations','city',          'VARCHAR(100)',  0,0,0,'City name; always Bengaluru for this project','scripts/08_load_mysql.py'),
-('locations','state',         'VARCHAR(100)',  0,0,0,'State name; always Karnataka for this project','scripts/08_load_mysql.py'),
-('locations','country',       'VARCHAR(100)',  0,0,0,'Country name; always India for this project','scripts/08_load_mysql.py'),
+('locations','city',          'VARCHAR(100)',  0,0,0,'City name, always Bengaluru for this project','scripts/08_load_mysql.py'),
+('locations','state',         'VARCHAR(100)',  0,0,0,'State name, always Karnataka for this project','scripts/08_load_mysql.py'),
+('locations','country',       'VARCHAR(100)',  0,0,0,'Country name, always India for this project','scripts/08_load_mysql.py'),
 ('locations','location_type', 'VARCHAR(100)',  0,0,0,'Coordinate-based extraction point, NOT an official weather station','scripts/08_load_mysql.py'),
 ('locations','created_at',    'TIMESTAMP',     0,0,0,'Row creation timestamp','scripts/08_load_mysql.py');
 
@@ -70,7 +70,7 @@ VALUES
 INSERT IGNORE INTO data_dictionary
     (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
 VALUES
-('date_dimension','date_key',    'DATE',        1,0,0,'The calendar date; serves as primary key','scripts/08_load_mysql.py'),
+('date_dimension','date_key',    'DATE',        1,0,0,'The calendar date, serves as primary key','scripts/08_load_mysql.py'),
 ('date_dimension','year',        'INT',          0,0,0,'4-digit calendar year','scripts/08_load_mysql.py'),
 ('date_dimension','month',       'INT',          0,0,0,'Month number 1-12','scripts/08_load_mysql.py'),
 ('date_dimension','day',         'INT',          0,0,0,'Day of month 1-31','scripts/08_load_mysql.py'),
@@ -95,10 +95,10 @@ VALUES
 ('festival_calendar','event_date',            'DATE',          0,0,0,'Primary observance date for the event','scripts/05_build_festival_calendar.py'),
 ('festival_calendar','event_type',            'VARCHAR(50)',   0,0,1,'High-level type: religious, national, regional, public','scripts/05_build_festival_calendar.py'),
 ('festival_calendar','festival_category',     'VARCHAR(100)',  0,0,1,'Cultural category: Hindu, Muslim, Christian, Secular etc.','scripts/05_build_festival_calendar.py'),
-('festival_calendar','state',                 'VARCHAR(100)',  0,0,1,'Primary state of observance; NULL if nationwide','scripts/05_build_festival_calendar.py'),
+('festival_calendar','state',                 'VARCHAR(100)',  0,0,1,'Primary state of observance, NULL if nationwide','scripts/05_build_festival_calendar.py'),
 ('festival_calendar','official_holiday_flag', 'TINYINT(1)',    0,0,0,'1 = Gazetted/official public holiday in Karnataka','scripts/05_build_festival_calendar.py'),
-('festival_calendar','start_date',            'DATE',          0,0,1,'First day of multi-day festival; NULL if single-day','scripts/05_build_festival_calendar.py'),
-('festival_calendar','end_date',              'DATE',          0,0,1,'Last day of multi-day festival; NULL if single-day','scripts/05_build_festival_calendar.py'),
+('festival_calendar','start_date',            'DATE',          0,0,1,'First day of multi-day festival, NULL if single-day','scripts/05_build_festival_calendar.py'),
+('festival_calendar','end_date',              'DATE',          0,0,1,'Last day of multi-day festival, NULL if single-day','scripts/05_build_festival_calendar.py'),
 ('festival_calendar','duration_days',         'INT',           0,0,1,'Number of calendar days the event spans','scripts/05_build_festival_calendar.py'),
 ('festival_calendar','source_url',            'TEXT',          0,0,1,'Reference URL used to verify the date','scripts/05_build_festival_calendar.py'),
 ('festival_calendar','verification_status',   'VARCHAR(50)',   0,0,1,'verified / unverified / approximate','scripts/05_build_festival_calendar.py'),
@@ -111,7 +111,7 @@ VALUES
 INSERT IGNORE INTO data_dictionary
     (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
 VALUES
-('long_weekend_calendar','lw_id',                     'INT AUTO_INCREMENT','lw_id',1,0,0,'Surrogate primary key'),
+('long_weekend_calendar','lw_id',                     'INT AUTO_INCREMENT', 1,0,0,'Surrogate primary key','scripts/05_build_festival_calendar.py'),
 ('long_weekend_calendar','period_start',              'DATE',          0,0,0,'First calendar day of the long-weekend period','scripts/05_build_festival_calendar.py'),
 ('long_weekend_calendar','period_end',                'DATE',          0,0,0,'Last calendar day of the long-weekend period','scripts/05_build_festival_calendar.py'),
 ('long_weekend_calendar','duration_days',             'INT',           0,0,0,'Total calendar days from period_start to period_end inclusive','scripts/05_build_festival_calendar.py'),
@@ -135,7 +135,7 @@ VALUES
 ('demand_weekly','keyword',         'VARCHAR(200)',        0,0,0,'Google Trends search term exactly as entered','scripts/04_process_google_trends.py'),
 ('demand_weekly','demand_category', 'VARCHAR(100)',        0,0,1,'Analyst-assigned category: travel, food, shopping, accommodation','scripts/04_process_google_trends.py'),
 ('demand_weekly','geo',             'VARCHAR(100)',        0,0,0,'Google Trends geo filter code e.g. IN-KA for Karnataka','scripts/04_process_google_trends.py'),
-('demand_weekly','interest_value',  'DECIMAL(5,2)',        0,0,0,'Normalized search interest 0-100; NOT transaction volume; not cross-keyword comparable','scripts/04_process_google_trends.py'),
+('demand_weekly','interest_value',  'DECIMAL(5,2)',        0,0,0,'Normalized search interest 0-100 -- NOT transaction volume -- not cross-keyword comparable','scripts/04_process_google_trends.py'),
 ('demand_weekly','source',          'VARCHAR(100)',        0,0,0,'Always google_trends for this table','scripts/04_process_google_trends.py'),
 ('demand_weekly','source_file',     'VARCHAR(255)',        0,0,0,'Original CSV filename from data/raw/google_trends/','scripts/04_process_google_trends.py'),
 ('demand_weekly','collected_at',    'DATETIME',            0,0,1,'Datetime when the Google Trends CSV was downloaded (manual)','scripts/04_process_google_trends.py'),
@@ -147,9 +147,9 @@ VALUES
 INSERT IGNORE INTO data_dictionary
     (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
 VALUES
-('text_articles','article_id',    'VARCHAR(50)',   1,0,0,'UUID v4 generated at collection time; stable across reruns','scripts/03_collect_gdelt.py'),
+('text_articles','article_id',    'VARCHAR(50)',   1,0,0,'UUID v4 generated at collection time, stable across reruns','scripts/03_collect_gdelt.py'),
 ('text_articles','title',         'TEXT',           0,0,1,'Article headline as returned by GDELT DOC API','scripts/03_collect_gdelt.py'),
-('text_articles','url',           'TEXT',           0,0,1,'Full URL to the article; full text NOT stored','scripts/03_collect_gdelt.py'),
+('text_articles','url',           'TEXT',           0,0,1,'Full URL to the article, full text NOT stored','scripts/03_collect_gdelt.py'),
 ('text_articles','domain',        'VARCHAR(255)',   0,0,1,'Registrable domain extracted from URL','scripts/03_collect_gdelt.py'),
 ('text_articles','published_at',  'DATETIME',       0,0,1,'Article publication datetime in UTC as reported by GDELT','scripts/03_collect_gdelt.py'),
 ('text_articles','observed_at',   'DATETIME',       0,0,1,'Datetime GDELT first indexed the article','scripts/03_collect_gdelt.py'),
@@ -169,7 +169,7 @@ INSERT IGNORE INTO data_dictionary
     (table_name, column_name, data_type, is_pk, is_fk, is_nullable, description, source_system)
 VALUES
 ('weather_hourly','weather_id',           'BIGINT AUTO_INCREMENT', 1,0,0,'Surrogate primary key','scripts/02_collect_weather.py'),
-('weather_hourly','location_id',          'VARCHAR(50)',            0,1,0,'FK to locations.location_id; identifies the extraction coordinate','scripts/02_collect_weather.py'),
+('weather_hourly','location_id',          'VARCHAR(50)',            0,1,0,'FK to locations.location_id, identifies the extraction coordinate','scripts/02_collect_weather.py'),
 ('weather_hourly','timestamp_ist',        'DATETIME',               0,0,0,'Observation datetime in IST (Asia/Kolkata UTC+5:30)','scripts/02_collect_weather.py'),
 ('weather_hourly','temperature_2m',       'DECIMAL(5,2)',           0,0,1,'Air temperature in °C at 2 m above ground level','Open-Meteo Historical API'),
 ('weather_hourly','relative_humidity_2m', 'DECIMAL(5,2)',           0,0,1,'Relative humidity in % at 2 m above ground level','Open-Meteo Historical API'),
@@ -178,6 +178,6 @@ VALUES
 ('weather_hourly','wind_speed_10m',       'DECIMAL(7,3)',           0,0,1,'Wind speed in km/h at 10 m above ground level','Open-Meteo Historical API'),
 ('weather_hourly','weather_code',         'SMALLINT',               0,0,1,'WMO weather interpretation code (0=clear, 95=thunderstorm etc.)','Open-Meteo Historical API'),
 ('weather_hourly','data_quality_flag',    'TINYINT(1)',             0,0,0,'0=OK, 1=suspect (gap-filled or statistical anomaly detected)','scripts/06_clean_all_data.py'),
-('weather_hourly','source',               'VARCHAR(100)',           0,0,0,'Always open_meteo_historical; model data not official station','scripts/02_collect_weather.py'),
+('weather_hourly','source',               'VARCHAR(100)',           0,0,0,'Always open_meteo_historical, model data not official station','scripts/02_collect_weather.py'),
 ('weather_hourly','collected_at',         'DATETIME',               0,0,1,'IST timestamp when collection script retrieved this record','scripts/02_collect_weather.py'),
-('weather_hourly','created_at',           'TIMESTAMP',              0,0,0,'Row insertion timestamp','scripts/08_load_mysql.py');
+('weather_hourly','created_at',           'TIMESTAMP',      0,0,0,'Row insertion timestamp','scripts/08_load_mysql.py');

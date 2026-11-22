@@ -13,6 +13,16 @@ weather,wind_speed_10m,0,0.0
 weather,weather_code,0,0.0
 weather,timestamp_ist,0,0.0
 weather,data_quality_flag,0,0.0
+google_trends,week_start,0,0.0
+google_trends,week_end,0,0.0
+google_trends,keyword,0,0.0
+google_trends,demand_category,0,0.0
+google_trends,geo,0,0.0
+google_trends,interest_value,0,0.0
+google_trends,source,0,0.0
+google_trends,source_file,0,0.0
+google_trends,collected_at,0,0.0
+google_trends,interest_missing_flag,0,0.0
 gdelt,article_id,0,0.0
 gdelt,title,0,0.0
 gdelt,url,0,0.0

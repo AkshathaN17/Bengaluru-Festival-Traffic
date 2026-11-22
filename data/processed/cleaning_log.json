@@ -7,12 +7,12 @@
     "issues_found": []
   },
   "google_trends": {
-    "records_in": 0,
-    "records_out": 0,
+    "records_in": 2528,
+    "records_out": 2528,
     "records_flagged": 0,
     "records_duplicated": 0,
     "issues_found": [
-      "Google Trends staging file not found: E:\\Desktop\\8PM Problem\\bengaluru_festival_demand\\data\\staging\\google_trends_standardized.csv"
+      "Corrected 2528 week_start values to Monday."
     ]
   },
   "gdelt": {
@@ -30,7 +30,7 @@
     "issues_found": []
   },
   "_meta": {
-    "run_timestamp": "2026-11-21T05:50:33.926243+00:00",
+    "run_timestamp": "2026-11-22T07:53:50.321585+00:00",
     "script": "06_clean_all_data.py",
     "project": "Bengaluru Festival Demand"
   }

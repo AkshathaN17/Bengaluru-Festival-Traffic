@@ -1,0 +1,23 @@
+{
+  "source_file": "trends_travel.csv",
+  "source_path": "C:\\Users\\shail\\Desktop\\Traffic_D&S\\Bengaluru-Festival-Traffic\\data\\raw\\google_trends\\trends_travel.csv",
+  "file_sha256": "12b612ffe361d234eb73cb020f7246f02aae57322acf4ef41def68ed88d0455d",
+  "processed_at": "2026-11-22T07:53:42.871731+00:00",
+  "demand_category": "Travel",
+  "geo": "IN",
+  "frequency": "weekly",
+  "keywords": [
+    "flight booking: (India)",
+    "train ticket: (India)",
+    "hotel booking: (India)",
+    "travel: (India)"
+  ],
+  "date_min": "2021-12-26",
+  "date_max": "2024-12-29",
+  "row_count": 632,
+  "had_lt1_values": false,
+  "lt1_treatment": "'<1' replaced with 0.5 (midpoint of [0,1)); flag had_lt1_values=true",
+  "normalisation_note": "Google Trends scores are relative within THIS FILE only. Values from different downloads/files are NOT directly comparable unless they were downloaded in a single request with all keywords together.",
+  "header_row_index": 2,
+  "warnings": []
+}

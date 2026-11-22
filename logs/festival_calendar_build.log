@@ -18,3 +18,42 @@
 2026-11-21 11:20:29,076 [INFO] festival_calendar —   190 period rows generated
 2026-11-21 11:20:29,076 [INFO] festival_calendar —   Long-weekend calendar saved: E:\Desktop\8PM Problem\bengaluru_festival_demand\data\processed\long_weekend_calendar.csv
 2026-11-21 11:20:29,089 [INFO] festival_calendar — Festival Calendar Builder — complete
+2026-11-22 12:58:45,832 [INFO] festival_calendar — ============================================================
+2026-11-22 12:58:45,834 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-22 12:58:45,834 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-22 12:58:45,848 [INFO] festival_calendar —   51 event rows generated
+2026-11-22 12:58:45,853 [INFO] festival_calendar —   Raw calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-22 12:58:45,859 [INFO] festival_calendar —   Processed calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv
+2026-11-22 12:58:45,860 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-22 12:58:45,878 [INFO] festival_calendar —   190 period rows generated
+2026-11-22 12:58:45,881 [INFO] festival_calendar —   Long-weekend calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\long_weekend_calendar.csv
+2026-11-22 13:02:24,070 [INFO] festival_calendar — ============================================================
+2026-11-22 13:02:24,070 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-22 13:02:24,071 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-22 13:02:24,083 [INFO] festival_calendar —   51 event rows generated
+2026-11-22 13:02:24,090 [INFO] festival_calendar —   Raw calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-22 13:02:24,094 [INFO] festival_calendar —   Processed calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv
+2026-11-22 13:02:24,095 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-22 13:02:24,112 [INFO] festival_calendar —   190 period rows generated
+2026-11-22 13:02:24,116 [INFO] festival_calendar —   Long-weekend calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\long_weekend_calendar.csv
+2026-11-22 13:02:24,124 [INFO] festival_calendar — Festival Calendar Builder — complete
+2026-11-22 13:06:01,783 [INFO] festival_calendar — ============================================================
+2026-11-22 13:06:01,783 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-22 13:06:01,783 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-22 13:06:01,792 [INFO] festival_calendar —   51 event rows generated
+2026-11-22 13:06:01,797 [INFO] festival_calendar —   Raw calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-22 13:06:01,801 [INFO] festival_calendar —   Processed calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv
+2026-11-22 13:06:01,801 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-22 13:06:01,813 [INFO] festival_calendar —   190 period rows generated
+2026-11-22 13:06:01,816 [INFO] festival_calendar —   Long-weekend calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\long_weekend_calendar.csv
+2026-11-22 13:06:01,821 [INFO] festival_calendar — Festival Calendar Builder — complete
+2026-11-22 13:23:44,002 [INFO] festival_calendar — ============================================================
+2026-11-22 13:23:44,002 [INFO] festival_calendar — Festival Calendar Builder — start
+2026-11-22 13:23:44,002 [INFO] festival_calendar — Building festival calendar from verified event data …
+2026-11-22 13:23:44,011 [INFO] festival_calendar —   51 event rows generated
+2026-11-22 13:23:44,011 [INFO] festival_calendar —   Raw calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\raw\festival_calendar\festival_events_raw.csv
+2026-11-22 13:23:44,018 [INFO] festival_calendar —   Processed calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\festival_calendar.csv
+2026-11-22 13:23:44,018 [INFO] festival_calendar — Building long-weekend calendar …
+2026-11-22 13:23:44,021 [INFO] festival_calendar —   190 period rows generated
+2026-11-22 13:23:44,031 [INFO] festival_calendar —   Long-weekend calendar saved: C:\Users\shail\Desktop\Traffic_D&S\Bengaluru-Festival-Traffic\data\processed\long_weekend_calendar.csv
+2026-11-22 13:23:44,038 [INFO] festival_calendar — Festival Calendar Builder — complete

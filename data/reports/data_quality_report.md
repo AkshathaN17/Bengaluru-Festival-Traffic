@@ -1,6 +1,6 @@
 # Bengaluru Festival Demand — Data Quality Report
 
-_Generated: 2026-11-21 05:50 UTC_
+_Generated: 2026-11-22 07:53 UTC_
 
 ## Executive Summary
 
@@ -8,14 +8,14 @@ _Generated: 2026-11-21 05:50 UTC_
 
 | Total checks | PASS | FAIL | WARNING |
 |---|---|---|---|
-| 31 | 30 | 0 | 1 |
+| 36 | 35 | 0 | 1 |
 
 ## Table Row Counts
 
 | Table | Row Count | Available |
 |---|---|---|
 | weather | 157,824 | Yes |
-| google_trends | 0 | No |
+| google_trends | 2,528 | Yes |
 | gdelt | 778 | Yes |
 | festival_calendar | 51 | Yes |
 
@@ -43,7 +43,12 @@ _Generated: 2026-11-21 05:50 UTC_
 
 | Check | Status | Detail |
 |---|---|---|
-| Google Trends file | ⚠️ WARNING | google_trends_cleaned.csv not found |
+| Google Trends file loaded | ✅ PASS | 2,528 rows |
+| Google Trends keyword coverage | ✅ PASS | 16 unique keywords |
+| google_trends date range | ⚠️ WARNING | actual 2021-12-20 00:00:00+00:00 → 2024-12-23 00:00:00+00:00 | expected 2022-01-01 → 2024-12-31 |
+| Google Trends geography | ✅ PASS | Geographies present: ['IN'] |
+| Google Trends interest_value completeness | ✅ PASS | 0 missing values |
+| google_trends duplicate PKs | ✅ PASS | No duplicates on ['keyword', 'week_start', 'geo'] |
 
 ## GDELT Articles
 
@@ -93,19 +98,19 @@ _Generated: 2026-11-21 05:50 UTC_
 | weather | weather_code | 0 | 0.0% |
 | weather | timestamp_ist | 0 | 0.0% |
 | weather | data_quality_flag | 0 | 0.0% |
-| gdelt | article_id | 0 | 0.0% |
-| gdelt | title | 0 | 0.0% |
-| gdelt | url | 0 | 0.0% |
-| gdelt | domain | 0 | 0.0% |
-| gdelt | published_at | 0 | 0.0% |
-| gdelt | observed_at | 0 | 0.0% |
+| google_trends | week_start | 0 | 0.0% |
+| google_trends | week_end | 0 | 0.0% |
+| google_trends | keyword | 0 | 0.0% |
+| google_trends | demand_category | 0 | 0.0% |
+| google_trends | geo | 0 | 0.0% |
+| google_trends | interest_value | 0 | 0.0% |
 
 ## Cleaning / Collection Log
 
 | Source | In | Out | Flagged | Duplicated | Issues |
 |---|---|---|---|---|---|
 | weather | 157,824 | 157,824 | 0 | 0 | 0 |
-| google_trends | 0 | 0 | 0 | 0 | 1 |
+| google_trends | 2,528 | 2,528 | 0 | 0 | 1 |
 | gdelt | 778 | 778 | 0 | 0 | 0 |
 | festival_calendar | 51 | 51 | 0 | 0 | 0 |
 

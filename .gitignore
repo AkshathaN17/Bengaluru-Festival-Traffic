@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+
+# Database backups / large dumps
+*.sql.gz
+*.dump
+bengaluru_festival_demand_backup.sql
+
+# OS generated files
+.DS_Store
+Thumbs.db

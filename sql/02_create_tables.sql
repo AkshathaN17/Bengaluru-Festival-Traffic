@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS source_registry (
     record_count           INT                     COMMENT 'Number of records in the file',
     license_info           TEXT                    COMMENT 'License or terms-of-use text',
     limitations            TEXT                    COMMENT 'Known data limitations or caveats',
-    collection_status      VARCHAR(50)             COMMENT 'SUCCESS / PARTIAL / FAILED',
+    collection_status      VARCHAR(100)            COMMENT 'SUCCESS / PARTIAL / FAILED',
     created_at             TIMESTAMP      NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (source_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
@@ -107,7 +107,7 @@ CREATE TABLE IF NOT EXISTS festival_calendar (
 -- ---------------------------------------------------------------------------
 -- 5. long_weekend_calendar
 --    Long-weekend periods derived from festival_calendar.
---    Bridge leave dates are NOT official holidays; they represent common
+--    Bridge leave dates are NOT official holidays, they represent common
 --    leave-taking patterns when a weekday falls between a holiday and a weekend.
 -- ---------------------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS long_weekend_calendar (
@@ -126,7 +126,7 @@ CREATE TABLE IF NOT EXISTS long_weekend_calendar (
     created_at                TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (lw_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-  COMMENT='Computed long-weekend periods; bridge leave is NOT an official holiday';
+  COMMENT='Computed long-weekend periods -- bridge leave is NOT an official holiday';
 
 
 -- ---------------------------------------------------------------------------
@@ -151,7 +151,7 @@ CREATE TABLE IF NOT EXISTS demand_weekly (
     PRIMARY KEY (demand_id),
     UNIQUE KEY uk_demand (week_start, keyword, geo, source_file)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-  COMMENT='Google Trends weekly normalized interest (0-100); NOT transaction volume';
+  COMMENT='Google Trends weekly normalized interest (0-100) -- NOT transaction volume';
 
 
 -- ---------------------------------------------------------------------------
@@ -178,7 +178,7 @@ CREATE TABLE IF NOT EXISTS text_articles (
     created_at      TIMESTAMP       NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (article_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-  COMMENT='GDELT article metadata only; full text NOT available via this API';
+  COMMENT='GDELT article metadata only -- full text NOT available via this API';
 
 
 -- ---------------------------------------------------------------------------
@@ -207,4 +207,4 @@ CREATE TABLE IF NOT EXISTS weather_hourly (
         FOREIGN KEY (location_id) REFERENCES locations(location_id)
         ON UPDATE CASCADE ON DELETE RESTRICT
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-  COMMENT='Open-Meteo hourly weather for 6 Bengaluru coordinates; model data, not official stations';
+  COMMENT='Open-Meteo hourly weather for 6 Bengaluru coordinates -- model data, not official stations';

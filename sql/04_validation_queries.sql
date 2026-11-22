@@ -89,7 +89,7 @@ FROM weather_hourly;
 
 -- ---------------------------------------------------------------------------
 -- 3. DUPLICATE CHECK — location_id + timestamp_ist in weather_hourly
---    The UNIQUE KEY uk_weather should prevent duplicates; this query surfaces
+--    The UNIQUE KEY uk_weather should prevent duplicates -- this query surfaces
 --    any that slipped through (should return 0 rows on a clean load).
 -- ---------------------------------------------------------------------------
 SELECT
