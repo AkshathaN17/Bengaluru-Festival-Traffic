@@ -519,15 +519,13 @@ Full column-level documentation is available in two locations:
 
 ## Analytical Visualizations & Case Study Findings
 
-The analytical findings for Case Study B ("The 8 PM Problem") are distilled into 5 publication-grade figures saved to `reports/figures/` via `scripts/10_generate_visualizations.py`:
+The analytical findings for Case Study B ("The 8 PM Problem") are distilled into 3 publication-grade figures saved to `reports/figures/` via `scripts/10_generate_visualizations.py`:
 
 | Figure | Title & Operational Traffic Focus | Output Path |
 |:---|:---|:---|
 | **Chart 1** | **The 8 PM Problem: Peak Commute Traffic Collides Directly with Evening Convective Downpours**<br/>Dual-panel aligning the diurnal commuter congestion curve (82%–96% peak delay, speed dropping to 11.5 km/h) directly above the 157,824-hour precipitation probability heatmap. | `reports/figures/01_hour_weekday_rain_heatmap.png` |
 | **Chart 2** | **Annual Arterial Traffic Stress Timeline: Diwali Drives Festive Peaks, While Christmas & Summer Vacations Fuel Major Secular Surges**<br/>Tracks weekly search mobility components alongside an empirical Composite Arterial Traffic Stress Index across 2022–2024, highlighting Diwali peaks, Christmas shopping/nightlife surges, and May summer outbound peaks. | `reports/figures/02_festival_demand_timeline.png` |
 | **Chart 3** | **Day-by-Day Traffic Reshaping: Diwali Demands a 14-Day Staging Window, While Durga & Ganesh Compress Traffic Shocks into 72h**<br/>Normalized arterial traffic congestion index (0–100) from Day T-7 to T+3, mapping Phase 1 (Retail Gridlock), Phase 2 (Highway Exodus Jam), and Phase 3 (Festival Day Free-Flow with -60% drop). | `reports/figures/03_festival_day_by_day_trajectories.png` |
-| **Chart 4** | **Spatial Corridor Vulnerability: Peak Commute Congestion & Downpour Exposure Across Bengaluru's 6 Key Arteries**<br/>2-panel comparison pairing peak rush congestion level (%) and rain speed collapse (<8 km/h at Silk Board/Whitefield) against downpour probability and volume (mm). | `reports/figures/04_spatial_corridor_vulnerability.png` |
-| **Chart 5** | **Public Information Landscape: Media Narrative Focuses Heavily on Traffic Disruptions, Highway Exoduses, and Festive Advisories**<br/>2-panel audit of verified GDELT news articles: Panel A (Slate Navy) breaks down traffic incident types; Panel B (Forest Emerald) displays traffic crisis reports by festival window. | `reports/figures/05_gdelt_media_dynamics.png` |
 
 ---
 
